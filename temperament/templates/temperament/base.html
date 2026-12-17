@@ -1,0 +1,80 @@
+{% load i18n static %}<!DOCTYPE html>
+{% get_current_language as LANG %}
+<html lang="{{ LANG }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}{% translate "Test de tempérament" %}{% endblock %}</title>
+  <meta name="description" content="{% translate 'Découvrez votre tempérament en 80 questions : colérique, sanguin, flegmatique ou mélancolique.' %}">
+  <link rel="icon" href="{% static 'temperament/favicon.svg' %}" type="image/svg+xml">
+  <link rel="stylesheet" href="{% static 'temperament/css/app.css' %}">
+  {# Appliqué avant l'affichage pour éviter un flash blanc en mode sombre #}
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script src="{% static 'temperament/js/app.js' %}" defer></script>
+  {% block tete %}{% endblock %}
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">{% translate "Aller au contenu" %}</a>
+
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a class="logo" href="{% url 'accueil' %}">
+        <span class="logo__pastilles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        {% translate "Tempérament" %}
+      </a>
+
+      <nav class="nav" aria-label="{% translate 'Navigation principale' %}">
+        <a href="{% url 'questionnaire' %}">{% translate "Le test" %}</a>
+        {% if user.is_authenticated %}
+          <a href="{% url 'historique' %}">{% translate "Mes résultats" %}</a>
+          <form method="post" action="{% url 'logout' %}">{% csrf_token %}
+            <button type="submit" class="lien">{% translate "Déconnexion" %}</button>
+          </form>
+        {% else %}
+          <a href="{% url 'login' %}">{% translate "Connexion" %}</a>
+        {% endif %}
+      </nav>
+
+      <div class="outils">
+        <form method="post" action="{% url 'set_language' %}" class="langues">
+          {% csrf_token %}
+          <input type="hidden" name="next" value="{{ request.get_full_path }}">
+          {% get_available_languages as LANGUES %}
+          {% for code, nom in LANGUES %}
+            <button type="submit" name="language" value="{{ code }}" lang="{{ code }}"
+                    {% if code == LANG %}aria-current="true"{% endif %}
+                    title="{% language code %}{{ nom }}{% endlanguage %}">{{ code|upper }}</button>
+          {% endfor %}
+        </form>
+        <button type="button" class="bouton-theme" data-bouton-theme
+                aria-label="{% translate 'Changer de thème clair / sombre' %}">
+          <svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    {% if messages %}
+      <div class="conteneur">
+        {% for m in messages %}<p class="message message--{{ m.tags }}" role="status">{{ m }}</p>{% endfor %}
+      </div>
+    {% endif %}
+    {% block contenu %}{% endblock %}
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>{% translate "Un outil de réflexion personnelle, pas un diagnostic psychologique." %}</p>
+      <p><a href="https://github.com/EmanuelUntesu/test-temperament">{% translate "Code source sur GitHub" %}</a></p>
+    </div>
+  </footer>
+</body>
+</html>

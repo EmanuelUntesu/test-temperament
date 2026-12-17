@@ -6,1310 +6,1141 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: test-temperament 2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-18 12:05+0100\n"
+"POT-Creation-Date: 2026-12-17 18:17+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?"
-"2:1));\n"
+"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?2:1));\n"
 
-#: .\quizz\templates\registration\login.html:6
-msgid "Autentificare - Test Temperament"
-msgstr ""
+msgid "dominant"
+msgstr "dominant"
 
-#: .\quizz\templates\registration\login.html:130
-msgid "Autentificare"
-msgstr ""
+msgid "Visites de l'accueil"
+msgstr "Vizite pe pagina principală"
 
-#: .\quizz\templates\registration\login.html:133
-msgid "Bun venit la testul de temperament!"
-msgstr ""
+msgid "Tests commencés"
+msgstr "Teste începute"
 
-#: .\quizz\templates\registration\login.html:134
+msgid "Tests terminés"
+msgstr "Teste finalizate"
+
+#, python-format
+msgid "Étape %(n)s"
+msgstr "Etapa %(n)s"
+
+msgid "Terminé"
+msgstr "Finalizat"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Ordinateur"
+msgstr "Calculator"
+
+msgid "Tablette"
+msgstr "Tabletă"
+
+msgid "Direct"
+msgstr "Direct"
+
+msgid "plus de 30 min"
+msgstr "peste 30 min"
+
+msgid "Statistiques anonymes"
+msgstr "Statistici anonime"
+
+msgid "Test de tempérament – administration"
+msgstr "Test de temperament – administrare"
+
+msgid "Administration"
+msgstr "Administrare"
+
+msgid "Test de tempérament"
+msgstr "Test de temperament"
+
+msgid "Colérique"
+msgstr "Coleric"
+
+msgid "Le colérique"
+msgstr "Colericul"
+
+msgid "énergique"
+msgstr "energic"
+
+msgid "déterminé"
+msgstr "hotărât"
+
+msgid "meneur"
+msgstr "lider"
+
 msgid ""
-"Te rugăm să te autentifici pentru a efectua testul și/sau a-ți accesa "
-"rezultatele."
+"Le colérique est énergique, impétueux et parfois impulsif. Ses émotions "
+"s'enchaînent vite et il passe facilement de l'enthousiasme à la déception. "
+"Très expressif, il se lit comme un livre ouvert. Dans un groupe, il prend "
+"naturellement les commandes et se donne à fond pour une idée ou une cause."
 msgstr ""
+"Colericul este energic, impetuos și uneori impulsiv. Emoțiile i se succed "
+"repede și trece ușor de la entuziasm la dezamăgire. Foarte expresiv, se "
+"citește ca o carte deschisă. Într-un grup preia în mod natural conducerea și "
+"se dăruiește cu totul unei idei sau unei cauze."
 
-#: .\quizz\templates\registration\login.html:139
-msgid "Utilizator sau parolă incorectă!"
+msgid "Prend des décisions rapidement"
+msgstr "Ia decizii rapid"
+
+msgid "Ne lâche pas face aux obstacles"
+msgstr "Nu renunță în fața obstacolelor"
+
+msgid "Sait mobiliser une équipe autour d'un objectif"
+msgstr "Știe să mobilizeze o echipă în jurul unui obiectiv"
+
+msgid "Organisé et tourné vers les résultats"
+msgstr "Organizat și orientat spre rezultate"
+
+msgid "Prendre le temps d'écouter avant de trancher"
+msgstr "Să-și facă timp să asculte înainte de a decide"
+
+msgid "Accepter que les autres avancent à leur rythme"
+msgstr "Să accepte că ceilalți avansează în ritmul lor"
+
+msgid "Garder un peu d'énergie pour soi : le repos fait partie du travail"
+msgstr "Să păstreze puțină energie pentru sine: odihna face parte din muncă"
+
+msgid "Sanguin"
+msgstr "Sangvin"
+
+msgid "Le sanguin"
+msgstr "Sangvinicul"
+
+msgid "sociable"
+msgstr "sociabil"
+
+msgid "optimiste"
+msgstr "optimist"
+
+msgid "adaptable"
+msgstr "adaptabil"
+
+msgid ""
+"Le sanguin est vif, joyeux et optimiste. Il s'adapte à presque toutes les "
+"situations et a souvent besoin de nouveauté. Ses émotions sont intenses mais "
+"passent vite. Il rebondit facilement après un échec et se fait des amis sans "
+"effort."
 msgstr ""
+"Sangvinicul este vioi, vesel și optimist. Se adaptează aproape oricărei "
+"situații și are des nevoie de ceva nou. Emoțiile lui sunt intense, dar trec "
+"repede. Își revine ușor după un eșec și își face prieteni fără efort."
 
-#: .\quizz\templates\registration\login.html:147
-msgid "Nume utilizator"
+msgid "Crée facilement le contact"
+msgstr "Intră ușor în contact cu oamenii"
+
+msgid "Met de la bonne humeur autour de lui"
+msgstr "Aduce voie bună în jur"
+
+msgid "S'adapte vite au changement"
+msgstr "Se adaptează repede la schimbare"
+
+msgid "Rebondit rapidement après un échec"
+msgstr "Își revine repede după un eșec"
+
+msgid "Finir un projet avant d'en commencer un autre"
+msgstr "Să termine un proiect înainte de a începe altul"
+
+msgid "Noter ses engagements pour ne rien oublier"
+msgstr "Să-și noteze angajamentele ca să nu uite nimic"
+
+msgid "Prendre soin des amitiés de longue date"
+msgstr "Să aibă grijă de prieteniile vechi"
+
+msgid "Flegmatique"
+msgstr "Flegmatic"
+
+msgid "Le flegmatique"
+msgstr "Flegmaticul"
+
+msgid "calme"
+msgstr "calm"
+
+msgid "patient"
+msgstr "răbdător"
+
+msgid "fiable"
+msgstr "de încredere"
+
+msgid ""
+"Le flegmatique est calme, posé et réfléchi. Sa patience semble sans limite. "
+"Il a une grande capacité de travail, surtout sur la durée, et se montre "
+"tenace et méticuleux. Plutôt réservé, il préfère souvent travailler seul et "
+"met du temps à s'adapter."
 msgstr ""
+"Flegmaticul este liniștit, calm și chibzuit. Răbdarea lui pare fără margini. "
+"Are o mare putere de muncă, mai ales pe termen lung, și este tenace și "
+"meticulos. Mai degrabă rezervat, preferă adesea să lucreze singur și se "
+"adaptează mai greu."
 
-#: .\quizz\templates\registration\login.html:151
-msgid "Parolă"
+msgid "Reste serein sous la pression"
+msgstr "Rămâne calm sub presiune"
+
+msgid "Travail régulier et soigné"
+msgstr "Muncă constantă și îngrijită"
+
+msgid "Bon médiateur dans les conflits"
+msgstr "Bun mediator în conflicte"
+
+msgid "Fiable sur le long terme"
+msgstr "De încredere pe termen lung"
+
+msgid "Oser donner son avis, même sans y être invité"
+msgstr "Să îndrăznească să-și spună părerea, chiar și neîntrebat"
+
+msgid "Sortir de temps en temps de sa routine"
+msgstr "Să iasă din când în când din rutină"
+
+msgid "Exprimer ce que l'on ressent plutôt que de tout garder"
+msgstr "Să-și exprime trăirile în loc să le țină pentru sine"
+
+msgid "Mélancolique"
+msgstr "Melancolic"
+
+msgid "Le mélancolique"
+msgstr "Melancolicul"
+
+msgid "sensible"
+msgstr "sensibil"
+
+msgid "profond"
+msgstr "profund"
+
+msgid "exigeant"
+msgstr "exigent"
+
+msgid ""
+"Le mélancolique est sensible et émotif, avec une vie intérieure riche. Très "
+"exigeant envers lui-même, il doute souvent de ses capacités. Il est plutôt "
+"discret et réservé, et l'adaptation sociale lui demande plus d'efforts qu'aux"
+" autres."
 msgstr ""
+"Melancolicul este sensibil și emotiv, cu o viață interioară bogată. Foarte "
+"exigent cu sine, se îndoiește adesea de propriile capacități. Este mai "
+"degrabă discret și rezervat, iar adaptarea socială îi cere mai mult efort "
+"decât altora."
 
-#: .\quizz\templates\registration\login.html:155
-msgid "Intră în cont"
+msgid "Sens du détail et du travail bien fait"
+msgstr "Atenție la detalii și la lucrul bine făcut"
+
+msgid "Grande capacité d'analyse"
+msgstr "Mare capacitate de analiză"
+
+msgid "Empathie et écoute"
+msgstr "Empatie și ascultare"
+
+msgid "Fidèle en amitié"
+msgstr "Prieten loial"
+
+msgid "Être aussi indulgent avec soi qu'avec les autres"
+msgstr "Să fie la fel de îngăduitor cu sine ca și cu ceilalți"
+
+msgid "Célébrer les petites réussites"
+msgstr "Să se bucure de micile reușite"
+
+msgid "Partager ses inquiétudes au lieu de les ressasser"
+msgstr "Să-și împărtășească grijile în loc să le rumege"
+
+msgid "utilisateur"
+msgstr "utilizator"
+
+msgid "partagé"
+msgstr "partajat"
+
+msgid "colérique"
+msgstr "coleric"
+
+msgid "sanguin"
+msgstr "sangvin"
+
+msgid "flegmatique"
+msgstr "flegmatic"
+
+msgid "mélancolique"
+msgstr "melancolic"
+
+msgid "durée (s)"
+msgstr "durată (s)"
+
+msgid "date"
+msgstr "dată"
+
+msgid "résultat"
+msgstr "rezultat"
+
+msgid "résultats"
+msgstr "rezultate"
+
+msgid "anonyme"
+msgstr "anonim"
+
+msgid "accueil"
+msgstr "pagina principală"
+
+msgid "test commencé"
+msgstr "test început"
+
+msgid "jour"
+msgstr "zi"
+
+msgid "page"
+msgstr "pagină"
+
+msgid "nombre"
+msgstr "număr"
+
+msgid "visite"
+msgstr "vizită"
+
+msgid "visites"
+msgstr "vizite"
+
+msgid "source"
+msgstr "sursă"
+
+msgid "langue"
+msgstr "limbă"
+
+msgid "appareil"
+msgstr "dispozitiv"
+
+msgid "étape atteinte"
+msgstr "etapă atinsă"
+
+msgid "PDF téléchargé"
+msgstr "PDF descărcat"
+
+msgid "lien partagé ouvert"
+msgstr "link partajat deschis"
+
+msgid "type"
+msgstr "tip"
+
+msgid "valeur"
+msgstr "valoare"
+
+msgid "compteur"
+msgstr "contor"
+
+msgid "compteurs"
+msgstr "contoare"
+
+msgid "Profil de tempérament"
+msgstr "Profil de temperament"
+
+#, python-format
+msgid "Test passé le %(date)s"
+msgstr "Test efectuat pe %(date)s"
+
+#, python-format
+msgid "Tempérament dominant : <b>%(nom)s</b>"
+msgstr "Temperament dominant: <b>%(nom)s</b>"
+
+msgid "Points forts"
+msgstr "Puncte forte"
+
+msgid "Pistes de progression"
+msgstr "Direcții de dezvoltare"
+
+msgid ""
+"Ce test est un outil de réflexion personnelle, pas un diagnostic "
+"psychologique."
 msgstr ""
+"Acest test este un instrument de reflecție personală, nu un diagnostic "
+"psihologic."
 
-#: .\quizz\templates\registration\login.html:159
-msgid "Nu ai un cont?"
+msgid ""
+"Je réussis là où d'autres échouent, non pas grâce à de meilleurs plans, mais "
+"parce que je persévère quand les autres se découragent et abandonnent."
 msgstr ""
+"Eu am succes acolo unde alții nu au, dar nu pentru că eu fac planuri mai "
+"bune, ci pentru că eu insist, în timp ce alții se descurajează și renunță."
 
-#: .\quizz\templates\registration\login.html:159
-msgid "Înregistrează-te acum"
+msgid "Ma nature calme m'aide à rester serein face à l'agitation et au stress."
 msgstr ""
+"Firea mea calmă mă ajută să stau liniștit în fața tulburărilor și stresului."
 
-#: .\test_temperament\settings.py:103
-msgid "Română"
+msgid ""
+"Quand je fais des projets, je pense avoir la capacité d'identifier assez "
+"précisément les obstacles et les dangers."
 msgstr ""
+"Atunci când îmi fac planuri, cred că am capacitatea să identific destul de "
+"exact piedicile și pericolele."
 
-#: .\test_temperament\settings.py:104
+msgid ""
+"L'enthousiasme de certaines personnes m'agace et je pense qu'il m'arrive de "
+"les « piquer »."
+msgstr "Mă deranjează entuziasmul unor oameni și cred că uneori îi «înțep»."
+
+msgid ""
+"D'habitude, j'attends que les autres engagent la conversation avec moi ou "
+"m'abordent."
+msgstr ""
+"De obicei, aștept ca alții să intre în discuție cu mine, să mă abordeze."
+
+msgid ""
+"Mes aptitudes de leader sont le résultat de ma persévérance et de mes "
+"efforts. Ce n'est pas un don naturel."
+msgstr ""
+"Aptitudinile mele de conducător sunt rezultatul stăruinței și efortului. Ele "
+"nu sunt un dar natural."
+
+msgid ""
+"J'ai du mal à parler aux autres, mais il m'est facile de les évaluer et de "
+"les analyser."
+msgstr ""
+"Îmi este greu să vorbesc cu alții, dar îmi este ușor să-i evaluez și să-i "
+"analizez."
+
+msgid ""
+"Je suis souvent en retard aux rendez-vous et je remarque que j'oublie les "
+"décisions qui ont été prises."
+msgstr ""
+"Adesea întârzii la întâlniri și constat că uit hotărârile care s-au luat."
+
+msgid ""
+"Je n'ai pas énormément d'amis, mais je suis profondément attaché à ceux que "
+"j'ai."
+msgstr ""
+"Nu sunt o persoană cu foarte mulți prieteni, dar sunt profund atașată de "
+"prietenii pe care îi am."
+
+msgid ""
+"Je suis influencé par les gens et les situations. Par exemple, si les autres "
+"sont travailleurs, je le suis aussi ; s'ils sont paresseux, je le deviens "
+"aussi."
+msgstr ""
+"Mă influențează oamenii și situațiile în care mă aflu. De exemplu: dacă "
+"ceilalți sunt harnici, sunt și eu; dacă ei sunt leneși, lenevesc și eu."
+
+msgid ""
+"Je sais toujours ce que j'ai à faire et je ne suis pas satisfait tant que mon"
+" travail n'est pas terminé."
+msgstr ""
+"Întotdeauna știu ce trebuie să fac, și dacă trebuie să fac ceva, nu sunt "
+"mulțumit până nu-mi termin munca."
+
+msgid ""
+"En général, je préfère les activités solitaires (comme la lecture) aux "
+"activités de groupe."
+msgstr ""
+"De regulă, prefer activitățile de unul singur (de exemplu lectura), în locul "
+"activităților care implică și pe alții."
+
+msgid ""
+"Je reviens sans cesse sur mes décisions, en me demandant si j'ai fait le bon "
+"choix."
+msgstr ""
+"Revin de nenumărate ori asupra unei decizii pe care am luat-o, întrebându-mă "
+"dacă am luat decizia cea bună."
+
+msgid ""
+"Parfois, j'aide quelqu'un à contrecœur parce que je sais que je pourrais "
+"élaborer un plan meilleur et plus simple."
+msgstr ""
+"Câteodată ajut pe cineva fără tragere de inimă, pentru că știu că pot să fac "
+"un plan mai bun și mai ușor de realizat."
+
+msgid "Je pense souvent aux personnes qui m'ont offensé. Je ne les oublie pas."
+msgstr "Adesea mă gândesc la persoanele care m-au insultat. Nu le uit."
+
+msgid ""
+"J'aime profiter de la vie et il semble que mon attitude soit contagieuse pour"
+" mon entourage."
+msgstr ""
+"Îmi place să mă bucur de viață și se pare că atitudinea mea îi molipsește pe "
+"cei din jur."
+
+msgid "Je m'analyse souvent et je revis les événements du passé."
+msgstr "Mă cercetez adesea și retrăiesc evenimentele din trecut."
+
+msgid ""
+"J'ai l'esprit vif et je suis capable de faire d'excellents plans, même à long"
+" terme."
+msgstr ""
+"Am o minte ascuțită și sunt capabil să fac planuri foarte bune, chiar și pe "
+"termen lung."
+
+msgid ""
+"Je serais peut-être plus sociable si je ne craignais pas d'être rejeté par "
+"les autres."
+msgstr ""
+"Poate aș fi mai sociabil dacă nu mi-ar fi teamă că oamenii mă vor respinge."
+
+msgid "J'aime être là où il se passe quelque chose."
+msgstr "Îmi place să fiu acolo unde se întâmplă ceva."
+
+msgid "Je suis attristé quand les autres m'ignorent ou m'évitent."
+msgstr "Sunt mâhnit când ceilalți mă ignoră sau mă evită."
+
+msgid ""
+"Certains disent que je suis né pour être un leader, à cause de ma tendance à "
+"prendre les commandes."
+msgstr ""
+"Unii îmi spun că sunt născut să fiu conducător, datorită tendinței mele de a "
+"lua comanda."
+
+msgid "Je sais où je veux aller et, en général, je m'efforce d'y parvenir."
+msgstr "Știu unde am de gând să ajung și, de obicei, îmi impun să ajung acolo."
+
+msgid "En général, je n'oublie pas ceux qui m'ont offensé."
+msgstr "În general, nu-i uit pe cei care m-au jignit."
+
+msgid "Je m'émeus rapidement. Tout ce qui se passe autour de moi m'affecte."
+msgstr "Mă emoționez repede. Tot ce se întâmplă în jur mă afectează."
+
+msgid ""
+"Il faut qu'il arrive quelque chose d'extraordinaire pour que je sois ému ou "
+"touché."
+msgstr ""
+"Trebuie să se întâmple ceva ieșit din comun ca să mă emoționeze și să mă "
+"afecteze."
+
+msgid "Mes réactions émotionnelles sont équilibrées."
+msgstr "Răspunsurile mele emoționale sunt echilibrate."
+
+msgid ""
+"Quand je vois deux personnes rire, je me demande si elles ne se moquent pas "
+"de moi."
+msgstr "Când văd că doi oameni râd, mă întreb dacă nu cumva râd de mine."
+
+msgid "Mon humeur est assez constante, sans trop d'oscillations."
+msgstr "Am o stare sufletească destul de constantă, fără prea multe oscilații."
+
+msgid ""
+"Mes amis me décriraient comme quelqu'un de détendu, avec un tempérament "
+"équilibré."
+msgstr ""
+"Prietenii mei m-ar descrie ca pe un om relaxat, cu un temperament echilibrat."
+
+msgid ""
+"Je devrais mieux me connaître ; j'ai tendance à sous-estimer mes capacités."
+msgstr ""
+"Ar trebui să mă cunosc mai bine; am tendința de a-mi subestima capacitățile."
+
+msgid ""
+"Si je dois faire quelque chose, je le fais, aussi désagréable que ce soit."
+msgstr "Dacă trebuie să fac ceva, o fac, oricât ar fi de neplăcut."
+
+msgid "Je pense souvent à mes rêves, mes espoirs et mes aspirations."
+msgstr "Mă gândesc adesea la visurile, speranțele și năzuințele mele."
+
+msgid "Je peux accepter mes échecs sans devenir déprimé ou en colère."
+msgstr ""
+"Pot să mă împac cu neîmplinirile mele, fără să ajung deprimat sau mânios."
+
+msgid ""
+"Je me fais de nouveaux amis si facilement que j'ai tendance à oublier les "
+"anciens."
+msgstr ""
+"Îmi fac prieteni noi cu atâta ușurință, încât tind să-i uit pe cei vechi."
+
+msgid ""
+"J'aime faire partie de différents groupes et avoir des centres d'intérêt "
+"variés."
+msgstr ""
+"Îmi place să fac parte din diferite grupuri și să am preocupări variate."
+
+msgid "J'ai tendance à avoir des pensées pessimistes et sombres."
+msgstr "Sunt înclinat spre gânduri pesimiste și sumbre."
+
+msgid "J'ai souvent du mal à terminer ce que j'ai commencé."
+msgstr "Adesea mi-e greu să termin ceea ce am început."
+
+msgid "En société, je suis spontané et bavard."
+msgstr "Între oameni, sunt spontan și vorbăreț."
+
+msgid "D'habitude, je ne me sens pas à l'aise en groupe."
+msgstr "De obicei nu mă simt bine în grup."
+
+msgid "J'aime les gens et j'ai tendance à toujours vouloir être entouré."
+msgstr "Îmi plac oamenii și tind să fiu mereu printre ei."
+
+msgid "Je pense que je ne devrais pas être aussi capricieux et sensible."
+msgstr "Cred că n-ar trebui să fiu așa de capricios și sensibil."
+
+msgid "Je suis généralement sur la défensive, plutôt qu'offensif."
+msgstr "De obicei sunt defensiv, nu ofensiv."
+
+msgid "Parfois, je songe à me venger du mal que l'on m'a fait."
+msgstr ""
+"Câteodată mă gândesc să mă răzbun pentru răul care mi s-a făcut vreodată."
+
+msgid "Les obstacles me rendent encore plus déterminé."
+msgstr "Piedicile mă fac și mai hotărât."
+
+msgid "J'ai une vie intérieure profonde."
+msgstr "Am o viață sufletească profundă."
+
+msgid "J'aime organiser mes projets à l'avance."
+msgstr "Îmi place să-mi organizez planurile din timp."
+
+msgid ""
+"Je suis amical. Je suis plein de vie et j'aime croquer la vie à pleines "
+"dents."
+msgstr "Sunt prietenos. Sunt plin de viață și-mi place să trăiesc."
+
+msgid "Il semble que je sois, par nature, un assez bon médiateur."
+msgstr "Se pare că, din fire, sunt un împăciuitor destul de bun."
+
+msgid "Mes amis me considèrent comme quelqu'un de diplomate."
+msgstr "Prietenii mă consideră o persoană cu tact."
+
+msgid "Je suis assez indulgent envers les autres."
+msgstr "Sunt destul de îngăduitor cu ceilalți."
+
+msgid "D'habitude, j'organise très bien mon travail."
+msgstr "De obicei îmi organizez foarte bine lucrul."
+
+msgid ""
+"Quand les choses tournent mal, je n'abandonne pas ; au contraire, je suis "
+"plus déterminé à les mener à bien."
+msgstr ""
+"Când lucrurile nu merg cum trebuie, nu mă dau bătut, ci sunt mai hotărât să "
+"le duc până la capăt."
+
+msgid "J'ai le don de résoudre les problèmes."
+msgstr "Am darul să rezolv problemele."
+
+msgid "Je suis calme, paisible et équilibré."
+msgstr "Sunt calm, liniștit și echilibrat."
+
+msgid "J'ai tendance à me vexer très facilement."
+msgstr "Am tendința să mă simt jignit foarte ușor."
+
+msgid "Je me considère comme une personne sociable et de bonne humeur."
+msgstr "Mă consider o persoană sociabilă, bine dispusă."
+
+msgid "J'ai tendance à m'apitoyer sur mon sort."
+msgstr "Am tendința să mă auto-compătimesc."
+
+msgid "Je suis quelqu'un d'assez courageux en public."
+msgstr "Sunt o persoană destul de curajoasă în public."
+
+msgid "L'un de mes points forts est ma forte volonté."
+msgstr "Unul dintre punctele mele tari este voința puternică."
+
+msgid "Je me sens très bien quand je participe à des fêtes ou célébrations."
+msgstr "Mă simt foarte bine când particip la serbări."
+
+msgid "En général, il m'est facile de me faire de nouveaux amis."
+msgstr "De obicei îmi este ușor să-mi fac noi prieteni."
+
+msgid "Mon style de vie est rapide, vif et actif."
+msgstr "Stilul meu de viață este rapid, precipitat și activ."
+
+msgid "Je dois apprendre à ne pas m'inquiéter autant."
+msgstr "Trebuie să învăț să nu mă îngrijorez atât de mult."
+
+msgid "D'habitude, j'agis et je parle lentement et calmement."
+msgstr "De obicei, acționez și vorbesc lent și calm."
+
+msgid "J'ai tendance à ressasser les mêmes choses."
+msgstr "Am tendința să mă tot gândesc la aceleași lucruri."
+
+msgid "Je suis quelqu'un avec qui il est assez facile de s'entendre."
+msgstr "Sunt o persoană cu care ceilalți se înțeleg destul de ușor."
+
+msgid "En règle générale, je finis ce que je commence."
+msgstr "De regulă, termin ce am început."
+
+msgid "Il est rare que je sois bouleversé."
+msgstr "Nu mi se întâmplă prea des să fiu întors pe dos."
+
+msgid "Je manque rarement de mots."
+msgstr "Rareori rămân în pană de cuvinte."
+
+msgid "D'habitude, je profite pleinement de la vie."
+msgstr "De obicei, mă bucur din plin de viață."
+
+msgid "Mes amis diraient que je suis extraverti (ouvert)."
+msgstr "Prietenii mei ar spune că sunt extrovertit (deschis)."
+
+msgid "Je suis souvent enclin à m'auto-analyser."
+msgstr "Adesea sunt înclinat să mă analizez."
+
+msgid "Les tâches inachevées me dérangent beaucoup."
+msgstr "Îndatoririle neterminate mă supără destul de mult."
+
+msgid "Je ne me mets pas facilement en colère."
+msgstr "Nu-mi ies prea ușor din fire."
+
+msgid "D'habitude, je travaille dur et avec persévérance."
+msgstr "De obicei, muncesc din greu și cu stăruință."
+
+msgid "Je n'aime pas les personnes qui s'opposent à moi."
+msgstr "Nu-mi plac persoanele care mi se împotrivesc."
+
+msgid ""
+"Il m'arrive rarement de me mettre en colère ou d'être submergé par mes "
+"émotions."
+msgstr "Rareori se întâmplă să mă mânii sau să mă las stăpânit de emoții."
+
+msgid "J'ai du mal à me faire de nouveaux amis."
+msgstr "Îmi este greu să-mi fac noi prieteni."
+
+msgid "Je ne devrais peut-être pas être aussi paresseux."
+msgstr "Poate că n-ar trebui să fiu așa de leneș."
+
+msgid "Page introuvable"
+msgstr "Pagina nu a fost găsită"
+
+msgid "Ce lien n'existe pas ou le résultat n'est plus partagé."
+msgstr "Acest link nu există sau rezultatul nu mai este partajat."
+
+msgid "Retour à l'accueil"
+msgstr "Înapoi la pagina principală"
+
+msgid "Pas encore de données."
+msgstr "Încă nu există date."
+
+msgid "Statistiques"
+msgstr "Statistici"
+
+msgid "Accueil"
+msgstr "Acasă"
+
+msgid ""
+"Chiffres agrégés sur l'ensemble des tests. Aucune donnée personnelle n'est "
+"affichée."
+msgstr ""
+"Cifre agregate pentru toate testele. Nu este afișată nicio dată personală."
+
+msgid "Tests passés"
+msgstr "Teste efectuate"
+
+#, python-format
+msgid "%(derniers_30j)s ces 30 derniers jours"
+msgstr "%(derniers_30j)s în ultimele 30 de zile"
+
+#, python-format
+msgid "%(visites_30j)s ces 30 derniers jours"
+msgstr "%(visites_30j)s în ultimele 30 de zile"
+
+#, python-format
+msgid "%(commences_30j)s ces 30 derniers jours"
+msgstr "%(commences_30j)s în ultimele 30 de zile"
+
+msgid "Taux de complétion"
+msgstr "Rată de finalizare"
+
+msgid "terminés / commencés"
+msgstr "finalizate / începute"
+
+msgid "Durée médiane"
+msgstr "Durată mediană"
+
+#, python-format
+msgid "sur %(n)s test"
+msgid_plural "sur %(n)s tests"
+msgstr[0] "din %(n)s test"
+msgstr[1] "din %(n)s teste"
+msgstr[2] "din %(n)s de teste"
+
+msgid "PDF téléchargés"
+msgstr "PDF-uri descărcate"
+
+msgid "Résultats partagés"
+msgstr "Rezultate partajate"
+
+#, python-format
+msgid "liens ouverts %(liens_ouverts)s fois"
+msgstr "linkuri deschise de %(liens_ouverts)s ori"
+
+msgid "Sans compte"
+msgstr "Fără cont"
+
+#, python-format
+msgid "%(p)s %% des tests faits avec un compte"
+msgstr "%(p)s %% din teste făcute cu un cont"
+
+msgid "Les 30 derniers jours"
+msgstr "Ultimele 30 de zile"
+
+msgid "Visites, tests commencés et terminés par jour"
+msgstr "Vizite, teste începute și finalizate pe zi"
+
+msgid "Où les gens s'arrêtent"
+msgstr "Unde se opresc oamenii"
+
+msgid "Part des personnes arrivées à l'étape 1 qui atteignent chaque étape."
+msgstr "Procentul celor ajunși la etapa 1 care ating fiecare etapă."
+
+msgid "D'où viennent les visiteurs"
+msgstr "De unde vin vizitatorii"
+
+msgid "Langue affichée"
+msgstr "Limba afișată"
+
+msgid "Appareil"
+msgstr "Dispozitiv"
+
+msgid ""
+"Comptés à l'arrivée sur le site (venant d'un autre site, d'une appli ou d'un "
+"lien direct), sans cookie ni adresse IP. Les robots et les comptes admin ne "
+"sont pas comptés."
+msgstr ""
+"Numărate la sosirea pe site (din alt site, dintr-o aplicație sau dintr-un "
+"link direct), fără cookie-uri și fără adrese IP. Roboții și conturile de "
+"admin nu sunt numărate."
+
+msgid "Durée du test"
+msgstr "Durata testului"
+
+msgid "Comptes"
+msgstr "Conturi"
+
+msgid "Comptes créés"
+msgstr "Conturi create"
+
+msgid "Ces 30 derniers jours"
+msgstr "Ultimele 30 de zile"
+
+msgid "Ont refait le test"
+msgstr "Au refăcut testul"
+
+msgid "Tests par compte (moyenne)"
+msgstr "Teste pe cont (medie)"
+
+msgid "Par tempérament"
+msgstr "Pe temperamente"
+
+msgid "Tempérament"
+msgstr "Temperament"
+
+msgid "Score moyen"
+msgstr "Scor mediu"
+
+msgid "Dominant chez"
+msgstr "Dominant la"
+
+msgid "Tests par mois"
+msgstr "Teste pe lună"
+
+msgid "Mois"
+msgstr "Lună"
+
+msgid "Afficher le mot de passe"
+msgstr "Afișează parola"
+
+msgid "Afficher"
+msgstr "Afișează"
+
+msgid "Créer un compte"
+msgstr "Creează un cont"
+
+msgid ""
+"Un nom d'utilisateur et un mot de passe suffisent. Les tests passés sans "
+"compte sur cet appareil y seront ajoutés."
+msgstr ""
+"Un nume de utilizator și o parolă sunt suficiente. Testele făcute fără cont "
+"pe acest dispozitiv vor fi adăugate în el."
+
+msgid "Créer mon compte"
+msgstr "Creează-mi contul"
+
+msgid "Déjà inscrit ?"
+msgstr "Ai deja cont?"
+
+msgid "Se connecter"
+msgstr "Conectează-te"
+
+msgid "Connexion"
+msgstr "Conectare"
+
+msgid ""
+"Le compte sert uniquement à garder l'historique de vos tests. Le test lui-"
+"même est accessible sans compte."
+msgstr ""
+"Contul servește doar la păstrarea istoricului testelor. Testul în sine se "
+"poate face fără cont."
+
+msgid "Pas encore de compte ?"
+msgstr "Nu ai încă un cont?"
+
+msgid "Graphique radar du profil"
+msgstr "Graficul radar al profilului"
+
+msgid "Test de personnalité"
+msgstr "Test de personalitate"
+
+msgid "Quel est votre tempérament ?"
+msgstr "Care este temperamentul tău?"
+
+#, python-format
+msgid ""
+"Colérique, sanguin, flegmatique ou mélancolique : répondez à %(nb_questions)s"
+" affirmations simples et découvrez le mélange qui vous ressemble."
+msgstr ""
+"Coleric, sangvin, flegmatic sau melancolic: răspunde la %(nb_questions)s de "
+"afirmații simple și descoperă combinația care ți se potrivește."
+
+msgid "Commencer le test"
+msgstr "Începe testul"
+
+msgid "Environ 10 minutes · sans inscription"
+msgstr "Cam 10 minute · fără înregistrare"
+
+msgid "Comment ça marche"
+msgstr "Cum funcționează"
+
+#, python-format
+msgid "%(nb_etapes)s courtes étapes"
+msgstr "%(nb_etapes)s pași scurți"
+
+msgid ""
+"10 affirmations par écran. Répondez Oui ou Non, sans trop réfléchir : la "
+"première impression est souvent la bonne."
+msgstr ""
+"10 afirmații pe ecran. Răspunde Da sau Nu fără să te gândești prea mult: "
+"prima impresie e de obicei cea bună."
+
+msgid "Votre profil"
+msgstr "Profilul tău"
+
+msgid ""
+"Un graphique montre la part de chaque tempérament, avec une explication de "
+"votre profil dominant, ses points forts et quelques conseils."
+msgstr ""
+"Un grafic arată ponderea fiecărui temperament, cu explicația profilului "
+"dominant, punctele lui forte și câteva sfaturi."
+
+msgid "À garder ou partager"
+msgstr "De păstrat sau de trimis"
+
+msgid ""
+"Téléchargez le résultat en PDF ou partagez-le par lien. Avec un compte, vous "
+"suivez aussi son évolution dans le temps."
+msgstr ""
+"Descarcă rezultatul în PDF sau trimite-l printr-un link. Cu un cont, îi poți "
+"urmări și evoluția în timp."
+
+msgid "Les quatre tempéraments"
+msgstr "Cele patru temperamente"
+
+msgid "Je fais le test"
+msgstr "Fac testul"
+
+msgid ""
+"Découvrez votre tempérament en 80 questions : colérique, sanguin, flegmatique"
+" ou mélancolique."
+msgstr ""
+"Descoperă-ți temperamentul în 80 de întrebări: coleric, sangvin, flegmatic "
+"sau melancolic."
+
+msgid "Aller au contenu"
+msgstr "Salt la conținut"
+
+msgid "Navigation principale"
+msgstr "Navigare principală"
+
+msgid "Le test"
+msgstr "Testul"
+
+msgid "Mes résultats"
+msgstr "Rezultatele mele"
+
+msgid "Déconnexion"
+msgstr "Deconectare"
+
+msgid "Changer de thème clair / sombre"
+msgstr "Schimbă tema luminoasă / întunecată"
+
+msgid "Un outil de réflexion personnelle, pas un diagnostic psychologique."
+msgstr "Un instrument de reflecție personală, nu un diagnostic psihologic."
+
+msgid "Code source sur GitHub"
+msgstr "Codul sursă pe GitHub"
+
+#, python-format
+msgid "Bonjour %(nom)s"
+msgstr "Salut, %(nom)s"
+
+msgid "Vous n'avez pas encore passé le test."
+msgstr "Încă nu ai făcut testul."
+
+msgid "Évolution dans le temps"
+msgstr "Evoluția în timp"
+
+msgid "Évolution des pourcentages de chaque tempérament, test après test"
+msgstr "Evoluția procentelor fiecărui temperament, de la un test la altul"
+
+msgid ""
+"Le graphique apparaîtra dès votre deuxième test. Repassez-le dans quelques "
+"mois pour voir ce qui change."
+msgstr ""
+"Graficul va apărea după al doilea test. Refă-l peste câteva luni ca să vezi "
+"ce se schimbă."
+
+msgid "Tous mes tests"
+msgstr "Toate testele mele"
+
+msgid "Refaire le test"
+msgstr "Refă testul"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Dominant"
+msgstr "Dominant"
+
+msgid "Col."
+msgstr "Col."
+
+msgid "San."
+msgstr "San."
+
+msgid "Fle."
+msgstr "Fle."
+
+msgid "Mél."
+msgstr "Mel."
+
+msgid "Actions"
+msgstr "Acțiuni"
+
+msgid "Supprimer ce résultat ?"
+msgstr "Ștergi acest rezultat?"
+
+msgid "Supprimer"
+msgstr "Șterge"
+
+msgid ""
+"Pour chaque affirmation, choisissez Oui si elle vous ressemble, Non sinon. Il"
+" n'y a pas de bonne ou de mauvaise réponse : fiez-vous à votre première "
+"impression."
+msgstr ""
+"Pentru fiecare afirmație, alege Da dacă ți se potrivește, altfel Nu. Nu "
+"există răspunsuri bune sau greșite: ai încredere în prima impresie."
+
+msgid ""
+"Vos réponses sont gardées sur cet appareil : vous pouvez fermer la page et "
+"reprendre plus tard."
+msgstr ""
+"Răspunsurile tale sunt păstrate pe acest dispozitiv: poți închide pagina și "
+"continua mai târziu."
+
+msgid "Questions répondues"
+msgstr "Întrebări la care ai răspuns"
+
+#, python-format
+msgid "Il manque une réponse, signalée en rouge ci-dessous."
+msgid_plural "Il manque %(n)s réponses, signalées en rouge ci-dessous."
+msgstr[0] "Lipsește un răspuns, marcat cu roșu mai jos."
+msgstr[1] "Lipsesc %(n)s răspunsuri, marcate cu roșu mai jos."
+msgstr[2] "Lipsesc %(n)s de răspunsuri, marcate cu roșu mai jos."
+
+msgid "Répondez à toutes les questions de cette étape pour continuer."
+msgstr "Răspunde la toate întrebările din acest pas pentru a continua."
+
+#, python-format
+msgid "Étape %(n)s sur %(total)s"
+msgstr "Pasul %(n)s din %(total)s"
+
+msgid "Oui"
+msgstr "Da"
+
+msgid "Non"
+msgstr "Nu"
+
+msgid "Précédent"
+msgstr "Înapoi"
+
+msgid "Suivant"
+msgstr "Înainte"
+
+msgid "Voir mon résultat"
+msgstr "Vezi rezultatul"
+
+msgid "Résultat"
+msgstr "Rezultat"
+
+msgid "Votre résultat"
+msgstr "Rezultatul tău"
+
+msgid "Résultat partagé"
+msgstr "Rezultat partajat"
+
+#, python-format
+msgid "Tempérament dominant : <span class=\"accent\">%(nom)s</span>"
+msgstr "Temperament dominant: <span class=\"accent\">%(nom)s</span>"
+
+msgid "Votre mélange"
+msgstr "Combinația ta"
+
+msgid "Télécharger en PDF"
+msgstr "Descarcă PDF"
+
+msgid "Lien public"
+msgstr "Link public"
+
+msgid "Copié !"
+msgstr "Copiat!"
+
+msgid "Copier"
+msgstr "Copiază"
+
+msgid "Arrêter le partage"
+msgstr "Oprește partajarea"
+
+msgid "Créer un lien de partage"
+msgstr "Creează un link de partajare"
+
+msgid "Voir mon évolution"
+msgstr "Vezi evoluția mea"
+
+msgid "Faire le test moi aussi"
+msgstr "Fac și eu testul"
+
+msgid "Garder ce résultat ?"
+msgstr "Vrei să păstrezi rezultatul?"
+
+msgid ""
+"Créez un compte gratuit : ce test y sera ajouté automatiquement et vous "
+"pourrez suivre l'évolution de votre profil."
+msgstr ""
+"Creează un cont gratuit: testul va fi adăugat automat și vei putea urmări "
+"evoluția profilului tău."
+
+msgid "J'ai déjà un compte"
+msgstr "Am deja un cont"
+
+msgid "Le lien public est actif. Vous pouvez le copier et l'envoyer."
+msgstr "Linkul public este activ. Îl poți copia și trimite."
+
+msgid "Le résultat n'est plus partagé."
+msgstr "Rezultatul nu mai este partajat."
+
+msgid "Le résultat a été supprimé."
+msgstr "Rezultatul a fost șters."
+
+msgid "Bienvenue ! Votre compte est créé."
+msgstr "Bun venit! Contul tău a fost creat."
+
 msgid "Français"
-msgstr ""
+msgstr "Franceză"
 
-#: .\venv\Lib\site-packages\django\contrib\messages\apps.py:16
-msgid "Messages"
-msgstr ""
+msgid "English"
+msgstr "Engleză"
 
-#: .\venv\Lib\site-packages\django\contrib\sitemaps\apps.py:8
-msgid "Site Maps"
-msgstr ""
+msgid "Română"
+msgstr "Română"
 
-#: .\venv\Lib\site-packages\django\contrib\staticfiles\apps.py:9
-msgid "Static Files"
-msgstr ""
+#~ msgid "Partagés"
+#~ msgstr "Partajate"
 
-#: .\venv\Lib\site-packages\django\contrib\syndication\apps.py:7
-msgid "Syndication"
-msgstr ""
+#~ msgid "Fréquentation"
+#~ msgstr "Trafic"
 
-#. Translators: String used to replace omitted page numbers in elided page
-#. range generated by paginators, e.g. [1, 2, '…', 5, 6, 7, '…', 9, 10].
-#: .\venv\Lib\site-packages\django\core\paginator.py:33
-msgid "…"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\paginator.py:35
-msgid "That page number is not an integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\paginator.py:36
-msgid "That page number is less than 1"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\paginator.py:37
-msgid "That page contains no results"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:22
-msgid "Enter a valid value."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:70
-msgid "Enter a valid domain name."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:153
-#: .\venv\Lib\site-packages\django\forms\fields.py:774
-msgid "Enter a valid URL."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:200
-msgid "Enter a valid integer."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:211
-msgid "Enter a valid email address."
-msgstr ""
-
-#. Translators: "letters" means latin letters: a-z and A-Z.
-#: .\venv\Lib\site-packages\django\core\validators.py:289
-msgid ""
-"Enter a valid “slug” consisting of letters, numbers, underscores or hyphens."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:297
-msgid ""
-"Enter a valid “slug” consisting of Unicode letters, numbers, underscores, or "
-"hyphens."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:309
-#: .\venv\Lib\site-packages\django\core\validators.py:318
-#: .\venv\Lib\site-packages\django\core\validators.py:332
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2220
-#, python-format
-msgid "Enter a valid %(protocol)s address."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:311
-msgid "IPv4"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:320
-#: .\venv\Lib\site-packages\django\utils\ipv6.py:43
-msgid "IPv6"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:334
-msgid "IPv4 or IPv6"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:375
-msgid "Enter only digits separated by commas."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:381
-#, python-format
-msgid "Ensure this value is %(limit_value)s (it is %(show_value)s)."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:416
-#, python-format
-msgid "Ensure this value is less than or equal to %(limit_value)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:425
-#, python-format
-msgid "Ensure this value is greater than or equal to %(limit_value)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:434
-#, python-format
-msgid "Ensure this value is a multiple of step size %(limit_value)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:441
-#, python-format
-msgid ""
-"Ensure this value is a multiple of step size %(limit_value)s, starting from "
-"%(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:473
-#, python-format
-msgid ""
-"Ensure this value has at least %(limit_value)d character (it has "
-"%(show_value)d)."
-msgid_plural ""
-"Ensure this value has at least %(limit_value)d characters (it has "
-"%(show_value)d)."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:491
-#, python-format
-msgid ""
-"Ensure this value has at most %(limit_value)d character (it has "
-"%(show_value)d)."
-msgid_plural ""
-"Ensure this value has at most %(limit_value)d characters (it has "
-"%(show_value)d)."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:514
-#: .\venv\Lib\site-packages\django\forms\fields.py:365
-#: .\venv\Lib\site-packages\django\forms\fields.py:404
-msgid "Enter a number."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:516
-#, python-format
-msgid "Ensure that there are no more than %(max)s digit in total."
-msgid_plural "Ensure that there are no more than %(max)s digits in total."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:521
-#, python-format
-msgid "Ensure that there are no more than %(max)s decimal place."
-msgid_plural "Ensure that there are no more than %(max)s decimal places."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:526
-#, python-format
-msgid ""
-"Ensure that there are no more than %(max)s digit before the decimal point."
-msgid_plural ""
-"Ensure that there are no more than %(max)s digits before the decimal point."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:597
-#, python-format
-msgid ""
-"File extension “%(extension)s” is not allowed. Allowed extensions are: "
-"%(allowed_extensions)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\core\validators.py:659
-msgid "Null characters are not allowed."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\base.py:1633
-#: .\venv\Lib\site-packages\django\forms\models.py:932
-msgid "and"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\base.py:1635
-#, python-format
-msgid "%(model_name)s with this %(field_labels)s already exists."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\constraints.py:20
-#, python-format
-msgid "Constraint “%(name)s” is violated."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:134
-#, python-format
-msgid "Value %(value)r is not a valid choice."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:135
-msgid "This field cannot be null."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:136
-msgid "This field cannot be blank."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:137
-#, python-format
-msgid "%(model_name)s with this %(field_label)s already exists."
-msgstr ""
-
-#. Translators: The 'lookup_type' is one of 'date', 'year' or
-#. 'month'. Eg: "Title must be unique for pub_date year"
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:141
-#, python-format
-msgid ""
-"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:180
-#, python-format
-msgid "Field of type: %(field_type)s"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1161
-#, python-format
-msgid "“%(value)s” value must be either True or False."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1162
-#, python-format
-msgid "“%(value)s” value must be either True, False, or None."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1164
-msgid "Boolean (Either True or False)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1214
-#, python-format
-msgid "String (up to %(max_length)s)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1216
-msgid "String (unlimited)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1325
-msgid "Comma-separated integers"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1426
-#, python-format
-msgid ""
-"“%(value)s” value has an invalid date format. It must be in YYYY-MM-DD "
-"format."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1430
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1565
-#, python-format
-msgid ""
-"“%(value)s” value has the correct format (YYYY-MM-DD) but it is an invalid "
-"date."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1434
-msgid "Date (without time)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1561
-#, python-format
-msgid ""
-"“%(value)s” value has an invalid format. It must be in YYYY-MM-DD "
-"HH:MM[:ss[.uuuuuu]][TZ] format."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1569
-#, python-format
-msgid ""
-"“%(value)s” value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]]"
-"[TZ]) but it is an invalid date/time."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1574
-msgid "Date (with time)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1701
-#, python-format
-msgid "“%(value)s” value must be a decimal number."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1703
-msgid "Decimal number"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1864
-#, python-format
-msgid ""
-"“%(value)s” value has an invalid format. It must be in [DD] "
-"[[HH:]MM:]ss[.uuuuuu] format."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1868
-msgid "Duration"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1920
-msgid "Email address"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1945
-msgid "File path"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2023
-#, python-format
-msgid "“%(value)s” value must be a float."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2025
-msgid "Floating point number"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2065
-#, python-format
-msgid "“%(value)s” value must be an integer."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2067
-msgid "Integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2163
-msgid "Big (8 byte) integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2180
-msgid "Small integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2188
-msgid "IPv4 address"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2219
-msgid "IP address"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2310
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2311
-#, python-format
-msgid "“%(value)s” value must be either None, True or False."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2313
-msgid "Boolean (Either True, False or None)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2364
-msgid "Positive big integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2379
-msgid "Positive integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2394
-msgid "Positive small integer"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2410
-#, python-format
-msgid "Slug (up to %(max_length)s)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2446
-msgid "Text"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2526
-#, python-format
-msgid ""
-"“%(value)s” value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
-"format."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2530
-#, python-format
-msgid ""
-"“%(value)s” value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
-"invalid time."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2534
-msgid "Time"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2642
-msgid "URL"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2666
-msgid "Raw binary data"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2731
-#, python-format
-msgid "“%(value)s” is not a valid UUID."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2733
-msgid "Universally unique identifier"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\files.py:244
-msgid "File"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\files.py:420
-msgid "Image"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\json.py:24
-msgid "A JSON object"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\json.py:26
-msgid "Value must be valid JSON."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\related.py:978
-#, python-format
-msgid "%(model)s instance with %(field)s %(value)r is not a valid choice."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\related.py:981
-msgid "Foreign Key (type determined by related field)"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1275
-msgid "One-to-one relationship"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1332
-#, python-format
-msgid "%(from)s-%(to)s relationship"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1334
-#, python-format
-msgid "%(from)s-%(to)s relationships"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1382
-msgid "Many-to-many relationship"
-msgstr ""
-
-#. Translators: If found as last label character, these punctuation
-#. characters will prevent the default label_suffix to be appended to
-#. the label
-#: .\venv\Lib\site-packages\django\forms\boundfield.py:188
-msgid ":?.!"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:92
-msgid "This field is required."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:314
-msgid "Enter a whole number."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:485
-#: .\venv\Lib\site-packages\django\forms\fields.py:1251
-msgid "Enter a valid date."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:508
-#: .\venv\Lib\site-packages\django\forms\fields.py:1252
-msgid "Enter a valid time."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:535
-msgid "Enter a valid date/time."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:569
-msgid "Enter a valid duration."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:570
-#, python-brace-format
-msgid "The number of days must be between {min_days} and {max_days}."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:639
-msgid "No file was submitted. Check the encoding type on the form."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:640
-msgid "No file was submitted."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:641
-msgid "The submitted file is empty."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:643
-#, python-format
-msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
-msgid_plural ""
-"Ensure this filename has at most %(max)d characters (it has %(length)d)."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:648
-msgid "Please either submit a file or check the clear checkbox, not both."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:716
-msgid ""
-"Upload a valid image. The file you uploaded was either not an image or a "
-"corrupted image."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:872
-#: .\venv\Lib\site-packages\django\forms\fields.py:959
-#: .\venv\Lib\site-packages\django\forms\models.py:1621
-#, python-format
-msgid "Select a valid choice. %(value)s is not one of the available choices."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:961
-#: .\venv\Lib\site-packages\django\forms\fields.py:1080
-#: .\venv\Lib\site-packages\django\forms\models.py:1619
-msgid "Enter a list of values."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:1081
-msgid "Enter a complete value."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:1323
-msgid "Enter a valid UUID."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\fields.py:1353
-msgid "Enter a valid JSON."
-msgstr ""
-
-#. Translators: This is the default suffix added to form field labels
-#: .\venv\Lib\site-packages\django\forms\forms.py:97
-msgid ":"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\forms.py:239
-#, python-format
-msgid "(Hidden field %(name)s) %(error)s"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\formsets.py:61
-#, python-format
-msgid ""
-"ManagementForm data is missing or has been tampered with. Missing fields: "
-"%(field_names)s. You may need to file a bug report if the issue persists."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\formsets.py:65
-#, python-format
-msgid "Please submit at most %(num)d form."
-msgid_plural "Please submit at most %(num)d forms."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\forms\formsets.py:70
-#, python-format
-msgid "Please submit at least %(num)d form."
-msgid_plural "Please submit at least %(num)d forms."
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\forms\formsets.py:484
-#: .\venv\Lib\site-packages\django\forms\formsets.py:491
-msgid "Order"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\formsets.py:499
-msgid "Delete"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:925
-#, python-format
-msgid "Please correct the duplicate data for %(field)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:930
-#, python-format
-msgid "Please correct the duplicate data for %(field)s, which must be unique."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:937
-#, python-format
-msgid ""
-"Please correct the duplicate data for %(field_name)s which must be unique "
-"for the %(lookup)s in %(date_field)s."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:946
-msgid "Please correct the duplicate values below."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:1383
-msgid "The inline value did not match the parent instance."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:1474
-msgid "Select a valid choice. That choice is not one of the available choices."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\models.py:1623
-#, python-format
-msgid "“%(pk)s” is not a valid value."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\utils.py:229
-#, python-format
-msgid ""
-"%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it "
-"may be ambiguous or it may not exist."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\widgets.py:528
-msgid "Clear"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\widgets.py:529
-msgid "Currently"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\widgets.py:530
-msgid "Change"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\widgets.py:869
-msgid "Unknown"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\widgets.py:870
-msgid "Yes"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\forms\widgets.py:871
-msgid "No"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\tasks\base.py:34
-msgctxt "Task"
-msgid "Ready"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\tasks\base.py:36
-msgctxt "Task"
-msgid "Running"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\tasks\base.py:38
-msgctxt "Task"
-msgid "Failed"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\tasks\base.py:40
-msgctxt "Task"
-msgid "Successful"
-msgstr ""
-
-#. Translators: Please do not add spaces around commas.
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:878
-msgid "yes,no,maybe"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:908
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:925
-#, python-format
-msgid "%(size)d byte"
-msgid_plural "%(size)d bytes"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:927
-#, python-format
-msgid "%s KB"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:929
-#, python-format
-msgid "%s MB"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:931
-#, python-format
-msgid "%s GB"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:933
-#, python-format
-msgid "%s TB"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\template\defaultfilters.py:935
-#, python-format
-msgid "%s PB"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dateformat.py:74
-msgid "p.m."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dateformat.py:75
-msgid "a.m."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dateformat.py:80
-msgid "PM"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dateformat.py:81
-msgid "AM"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dateformat.py:153
-msgid "midnight"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dateformat.py:155
-msgid "noon"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:7
-msgid "Monday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:8
-msgid "Tuesday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:9
-msgid "Wednesday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:10
-msgid "Thursday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:11
-msgid "Friday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:12
-msgid "Saturday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:13
-msgid "Sunday"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:16
-msgid "Mon"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:17
-msgid "Tue"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:18
-msgid "Wed"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:19
-msgid "Thu"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:20
-msgid "Fri"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:21
-msgid "Sat"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:22
-msgid "Sun"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:25
-msgid "January"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:26
-msgid "February"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:27
-msgid "March"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:28
-msgid "April"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:29
-msgid "May"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:30
-msgid "June"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:31
-msgid "July"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:32
-msgid "August"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:33
-msgid "September"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:34
-msgid "October"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:35
-msgid "November"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:36
-msgid "December"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:39
-msgid "jan"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:40
-msgid "feb"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:41
-msgid "mar"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:42
-msgid "apr"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:43
-msgid "may"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:44
-msgid "jun"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:45
-msgid "jul"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:46
-msgid "aug"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:47
-msgid "sep"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:48
-msgid "oct"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:49
-msgid "nov"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:50
-msgid "dec"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:53
-msgctxt "abbrev. month"
-msgid "Jan."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:54
-msgctxt "abbrev. month"
-msgid "Feb."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:55
-msgctxt "abbrev. month"
-msgid "March"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:56
-msgctxt "abbrev. month"
-msgid "April"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:57
-msgctxt "abbrev. month"
-msgid "May"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:58
-msgctxt "abbrev. month"
-msgid "June"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:59
-msgctxt "abbrev. month"
-msgid "July"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:60
-msgctxt "abbrev. month"
-msgid "Aug."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:61
-msgctxt "abbrev. month"
-msgid "Sept."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:62
-msgctxt "abbrev. month"
-msgid "Oct."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:63
-msgctxt "abbrev. month"
-msgid "Nov."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:64
-msgctxt "abbrev. month"
-msgid "Dec."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:67
-msgctxt "alt. month"
-msgid "January"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:68
-msgctxt "alt. month"
-msgid "February"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:69
-msgctxt "alt. month"
-msgid "March"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:70
-msgctxt "alt. month"
-msgid "April"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:71
-msgctxt "alt. month"
-msgid "May"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:72
-msgctxt "alt. month"
-msgid "June"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:73
-msgctxt "alt. month"
-msgid "July"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:74
-msgctxt "alt. month"
-msgid "August"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:75
-msgctxt "alt. month"
-msgid "September"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:76
-msgctxt "alt. month"
-msgid "October"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:77
-msgctxt "alt. month"
-msgid "November"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\dates.py:78
-msgctxt "alt. month"
-msgid "December"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\ipv6.py:20
-msgid "This is not a valid IPv6 address."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\text.py:76
-#, python-format
-msgctxt "String to return when truncating text"
-msgid "%(truncated_text)s…"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\text.py:288
-msgid "or"
-msgstr ""
-
-#. Translators: This string is used as a separator between list elements
-#: .\venv\Lib\site-packages\django\utils\text.py:307
-#: .\venv\Lib\site-packages\django\utils\timesince.py:135
-msgid ", "
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\utils\timesince.py:8
-#, python-format
-msgid "%(num)d year"
-msgid_plural "%(num)d years"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\utils\timesince.py:9
-#, python-format
-msgid "%(num)d month"
-msgid_plural "%(num)d months"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\utils\timesince.py:10
-#, python-format
-msgid "%(num)d week"
-msgid_plural "%(num)d weeks"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\utils\timesince.py:11
-#, python-format
-msgid "%(num)d day"
-msgid_plural "%(num)d days"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\utils\timesince.py:12
-#, python-format
-msgid "%(num)d hour"
-msgid_plural "%(num)d hours"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\utils\timesince.py:13
-#, python-format
-msgid "%(num)d minute"
-msgid_plural "%(num)d minutes"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:29
-msgid "Forbidden"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:30
-msgid "CSRF verification failed. Request aborted."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:34
-msgid ""
-"You are seeing this message because this HTTPS site requires a “Referer "
-"header” to be sent by your web browser, but none was sent. This header is "
-"required for security reasons, to ensure that your browser is not being "
-"hijacked by third parties."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:40
-msgid ""
-"If you have configured your browser to disable “Referer” headers, please re-"
-"enable them, at least for this site, or for HTTPS connections, or for “same-"
-"origin” requests."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:45
-msgid ""
-"If you are using the <meta name=\"referrer\" content=\"no-referrer\"> tag or "
-"including the “Referrer-Policy: no-referrer” header, please remove them. The "
-"CSRF protection requires the “Referer” header to do strict referer checking. "
-"If you’re concerned about privacy, use alternatives like <a "
-"rel=\"noreferrer\" …> for links to third-party sites."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:54
-msgid ""
-"You are seeing this message because this site requires a CSRF cookie when "
-"submitting forms. This cookie is required for security reasons, to ensure "
-"that your browser is not being hijacked by third parties."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:60
-msgid ""
-"If you have configured your browser to disable cookies, please re-enable "
-"them, at least for this site, or for “same-origin” requests."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\csrf.py:66
-msgid "More information is available with DEBUG=True."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:44
-msgid "No year specified"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:64
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:115
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:214
-msgid "Date out of range"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:94
-msgid "No month specified"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:147
-msgid "No day specified"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:194
-msgid "No week specified"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:353
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:384
-#, python-format
-msgid "No %(verbose_name_plural)s available"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:680
-#, python-format
-msgid ""
-"Future %(verbose_name_plural)s not available because "
-"%(class_name)s.allow_future is False."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\dates.py:720
-#, python-format
-msgid "Invalid date string “%(datestr)s” given format “%(format)s”"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\detail.py:56
-#, python-format
-msgid "No %(verbose_name)s found matching the query"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\list.py:70
-msgid "Page is not “last”, nor can it be converted to an int."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\list.py:77
-#, python-format
-msgid "Invalid page (%(page_number)s): %(message)s"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\generic\list.py:173
-#, python-format
-msgid "Empty list and “%(class_name)s.allow_empty” is False."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\static.py:49
-msgid "Directory indexes are not allowed here."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\static.py:51
-#, python-format
-msgid "“%(path)s” does not exist"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\static.py:68
-#: .\venv\Lib\site-packages\django\views\templates\directory_index.html:8
-#: .\venv\Lib\site-packages\django\views\templates\directory_index.html:11
-#, python-format
-msgid "Index of %(directory)s"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:7
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:204
-msgid "The install worked successfully! Congratulations!"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:206
-#, python-format
-msgid ""
-"View <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
-"target=\"_blank\" rel=\"noopener\">release notes</a> for Django %(version)s"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:208
-#, python-format
-msgid ""
-"You are seeing this page because <a href=\"https://docs.djangoproject.com/en/"
-"%(version)s/ref/settings/#debug\" target=\"_blank\" "
-"rel=\"noopener\">DEBUG=True</a> is in your settings file and you have not "
-"configured any URLs."
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:217
-msgid "Django Documentation"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:218
-msgid "Topics, references, &amp; how-to’s"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:226
-msgid "Tutorial: A Polling App"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:227
-msgid "Get started with Django"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:235
-msgid "Django Community"
-msgstr ""
-
-#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:236
-msgid "Connect, get help, or contribute"
-msgstr ""
+#~ msgid "Accueil, 30 derniers jours"
+#~ msgstr "Pagina principală, ultimele 30 de zile"

@@ -1,0 +1,88 @@
+{% extends "temperament/base.html" %}
+{% load i18n l10n %}
+{% block titre %}{% translate "Mes résultats" %} · {% translate "Test de tempérament" %}{% endblock %}
+{% block contenu %}
+<div class="conteneur">
+  <header class="resultat__entete">
+    <p class="surtitre">{% blocktranslate with nom=user.username %}Bonjour {{ nom }}{% endblocktranslate %}</p>
+    <h1>{% translate "Mes résultats" %}</h1>
+  </header>
+
+  {% if not resultats %}
+    <div class="carte vide">
+      <p>{% translate "Vous n'avez pas encore passé le test." %}</p>
+      <a class="bouton" href="{% url 'questionnaire' %}">{% translate "Commencer le test" %}</a>
+    </div>
+  {% else %}
+    <section class="carte" aria-labelledby="titre-evolution">
+      <h2 id="titre-evolution">{% translate "Évolution dans le temps" %}</h2>
+      {% if evolution %}
+        <ul class="legende">
+          {% for s in evolution.series %}<li style="--c: {{ s.couleur }}">{{ s.nom }}</li>{% endfor %}
+        </ul>
+        <div class="graphique-defilant">
+          {% localize off %}
+          <svg class="evolution" viewBox="0 0 {{ evolution.largeur }} {{ evolution.hauteur }}" role="img" aria-labelledby="evolution-titre">
+            <title id="evolution-titre">{% translate "Évolution des pourcentages de chaque tempérament, test après test" %}</title>
+            {% for l in evolution.lignes %}
+              <line class="evolution__grille" x1="{{ evolution.g }}" x2="{{ evolution.d }}" y1="{{ l.y }}" y2="{{ l.y }}"/>
+              <text class="evolution__axe" x="{{ evolution.g|add:'-8' }}" y="{{ l.y }}" dy="4" text-anchor="end">{{ l.v }}</text>
+            {% endfor %}
+            {% for d in evolution.dates %}
+              <text class="evolution__axe" x="{{ d.x }}" y="{{ evolution.hauteur }}" dy="-12" text-anchor="{{ d.ancre }}">{{ d.date|date:"d/m/y" }}</text>
+            {% endfor %}
+            {% for s in evolution.series %}
+              <polyline class="evolution__ligne" points="{{ s.trace }}" stroke="{{ s.couleur }}"/>
+              {% for p in s.points %}
+                <circle cx="{{ p.x }}" cy="{{ p.y }}" r="4" fill="{{ s.couleur }}"><title>{{ s.nom }} : {{ p.v|floatformat:0 }} %</title></circle>
+              {% endfor %}
+            {% endfor %}
+          </svg>
+          {% endlocalize %}
+        </div>
+      {% else %}
+        <p class="indication">{% translate "Le graphique apparaîtra dès votre deuxième test. Repassez-le dans quelques mois pour voir ce qui change." %}</p>
+      {% endif %}
+    </section>
+
+    <section class="carte" aria-labelledby="titre-liste">
+      <div class="carte__entete">
+        <h2 id="titre-liste">{% translate "Tous mes tests" %}</h2>
+        <a class="bouton bouton--petit" href="{% url 'questionnaire' %}">{% translate "Refaire le test" %}</a>
+      </div>
+      <div class="tableau-defilant">
+        <table class="tableau">
+          <thead>
+            <tr>
+              <th scope="col">{% translate "Date" %}</th>
+              <th scope="col">{% translate "Dominant" %}</th>
+              <th scope="col">{% translate "Col." %}</th>
+              <th scope="col">{% translate "San." %}</th>
+              <th scope="col">{% translate "Fle." %}</th>
+              <th scope="col">{% translate "Mél." %}</th>
+              <th scope="col"><span class="visuellement-cache">{% translate "Actions" %}</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for r, dom in resultats %}
+              <tr>
+                <td><a href="{{ r.get_absolute_url }}">{{ r.date|date:"SHORT_DATETIME_FORMAT" }}</a></td>
+                <td><span class="pastille" style="--c: {{ dom.couleur }}">{{ dom.nom }}</span>{% if r.public %} <span class="badge">{% translate "partagé" %}</span>{% endif %}</td>
+                <td>{{ r.colerique|floatformat:0 }}</td>
+                <td>{{ r.sanguin|floatformat:0 }}</td>
+                <td>{{ r.flegmatique|floatformat:0 }}</td>
+                <td>{{ r.melancolique|floatformat:0 }}</td>
+                <td>
+                  <form method="post" action="{% url 'supprimer' r.jeton %}" data-confirmer="{% translate 'Supprimer ce résultat ?' %}">{% csrf_token %}
+                    <button type="submit" class="lien lien--danger">{% translate "Supprimer" %}</button>
+                  </form>
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  {% endif %}
+</div>
+{% endblock %}

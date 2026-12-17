@@ -1,0 +1,1135 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: test-temperament 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 18:17+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "dominant"
+msgstr "dominant"
+
+msgid "Visites de l'accueil"
+msgstr "Home page visits"
+
+msgid "Tests commencés"
+msgstr "Tests started"
+
+msgid "Tests terminés"
+msgstr "Tests completed"
+
+#, python-format
+msgid "Étape %(n)s"
+msgstr "Step %(n)s"
+
+msgid "Terminé"
+msgstr "Completed"
+
+msgid "Mobile"
+msgstr "Mobile"
+
+msgid "Ordinateur"
+msgstr "Computer"
+
+msgid "Tablette"
+msgstr "Tablet"
+
+msgid "Direct"
+msgstr "Direct"
+
+msgid "plus de 30 min"
+msgstr "over 30 min"
+
+msgid "Statistiques anonymes"
+msgstr "Anonymous statistics"
+
+msgid "Test de tempérament – administration"
+msgstr "Temperament test – administration"
+
+msgid "Administration"
+msgstr "Administration"
+
+msgid "Test de tempérament"
+msgstr "Temperament test"
+
+msgid "Colérique"
+msgstr "Choleric"
+
+msgid "Le colérique"
+msgstr "The choleric"
+
+msgid "énergique"
+msgstr "energetic"
+
+msgid "déterminé"
+msgstr "determined"
+
+msgid "meneur"
+msgstr "leader"
+
+msgid ""
+"Le colérique est énergique, impétueux et parfois impulsif. Ses émotions "
+"s'enchaînent vite et il passe facilement de l'enthousiasme à la déception. "
+"Très expressif, il se lit comme un livre ouvert. Dans un groupe, il prend "
+"naturellement les commandes et se donne à fond pour une idée ou une cause."
+msgstr ""
+"The choleric is energetic, impetuous and sometimes impulsive. Their emotions "
+"change quickly and they easily swing from enthusiasm to disappointment. Very "
+"expressive, they are easy to read. In a group they naturally take charge and "
+"throw themselves fully into an idea or a cause."
+
+msgid "Prend des décisions rapidement"
+msgstr "Makes decisions quickly"
+
+msgid "Ne lâche pas face aux obstacles"
+msgstr "Doesn't give up when facing obstacles"
+
+msgid "Sait mobiliser une équipe autour d'un objectif"
+msgstr "Can rally a team around a goal"
+
+msgid "Organisé et tourné vers les résultats"
+msgstr "Organised and results-driven"
+
+msgid "Prendre le temps d'écouter avant de trancher"
+msgstr "Take time to listen before deciding"
+
+msgid "Accepter que les autres avancent à leur rythme"
+msgstr "Accept that others move at their own pace"
+
+msgid "Garder un peu d'énergie pour soi : le repos fait partie du travail"
+msgstr "Keep some energy for yourself: rest is part of the work"
+
+msgid "Sanguin"
+msgstr "Sanguine"
+
+msgid "Le sanguin"
+msgstr "The sanguine"
+
+msgid "sociable"
+msgstr "sociable"
+
+msgid "optimiste"
+msgstr "optimistic"
+
+msgid "adaptable"
+msgstr "adaptable"
+
+msgid ""
+"Le sanguin est vif, joyeux et optimiste. Il s'adapte à presque toutes les "
+"situations et a souvent besoin de nouveauté. Ses émotions sont intenses mais "
+"passent vite. Il rebondit facilement après un échec et se fait des amis sans "
+"effort."
+msgstr ""
+"The sanguine is lively, cheerful and optimistic. They adapt to almost any "
+"situation and often need something new. Their emotions are intense but pass "
+"quickly. They bounce back easily after a setback and make friends "
+"effortlessly."
+
+msgid "Crée facilement le contact"
+msgstr "Connects easily with people"
+
+msgid "Met de la bonne humeur autour de lui"
+msgstr "Spreads good mood around"
+
+msgid "S'adapte vite au changement"
+msgstr "Adapts quickly to change"
+
+msgid "Rebondit rapidement après un échec"
+msgstr "Bounces back quickly after failure"
+
+msgid "Finir un projet avant d'en commencer un autre"
+msgstr "Finish one project before starting another"
+
+msgid "Noter ses engagements pour ne rien oublier"
+msgstr "Write down commitments so nothing is forgotten"
+
+msgid "Prendre soin des amitiés de longue date"
+msgstr "Look after long-standing friendships"
+
+msgid "Flegmatique"
+msgstr "Phlegmatic"
+
+msgid "Le flegmatique"
+msgstr "The phlegmatic"
+
+msgid "calme"
+msgstr "calm"
+
+msgid "patient"
+msgstr "patient"
+
+msgid "fiable"
+msgstr "reliable"
+
+msgid ""
+"Le flegmatique est calme, posé et réfléchi. Sa patience semble sans limite. "
+"Il a une grande capacité de travail, surtout sur la durée, et se montre "
+"tenace et méticuleux. Plutôt réservé, il préfère souvent travailler seul et "
+"met du temps à s'adapter."
+msgstr ""
+"The phlegmatic is calm, composed and thoughtful, with seemingly endless "
+"patience. They have a great capacity for work, especially over the long run, "
+"and are persistent and meticulous. Rather reserved, they often prefer working"
+" alone and take time to adapt."
+
+msgid "Reste serein sous la pression"
+msgstr "Stays calm under pressure"
+
+msgid "Travail régulier et soigné"
+msgstr "Steady, careful work"
+
+msgid "Bon médiateur dans les conflits"
+msgstr "Good mediator in conflicts"
+
+msgid "Fiable sur le long terme"
+msgstr "Reliable in the long run"
+
+msgid "Oser donner son avis, même sans y être invité"
+msgstr "Dare to give an opinion, even when not asked"
+
+msgid "Sortir de temps en temps de sa routine"
+msgstr "Step out of the routine from time to time"
+
+msgid "Exprimer ce que l'on ressent plutôt que de tout garder"
+msgstr "Express feelings rather than keeping everything in"
+
+msgid "Mélancolique"
+msgstr "Melancholic"
+
+msgid "Le mélancolique"
+msgstr "The melancholic"
+
+msgid "sensible"
+msgstr "sensitive"
+
+msgid "profond"
+msgstr "deep"
+
+msgid "exigeant"
+msgstr "demanding"
+
+msgid ""
+"Le mélancolique est sensible et émotif, avec une vie intérieure riche. Très "
+"exigeant envers lui-même, il doute souvent de ses capacités. Il est plutôt "
+"discret et réservé, et l'adaptation sociale lui demande plus d'efforts qu'aux"
+" autres."
+msgstr ""
+"The melancholic is sensitive and emotional, with a rich inner life. Very "
+"demanding of themselves, they often doubt their own abilities. Rather "
+"discreet and reserved, they find social adaptation harder than others do."
+
+msgid "Sens du détail et du travail bien fait"
+msgstr "Eye for detail and a job well done"
+
+msgid "Grande capacité d'analyse"
+msgstr "Strong analytical skills"
+
+msgid "Empathie et écoute"
+msgstr "Empathy and listening"
+
+msgid "Fidèle en amitié"
+msgstr "Loyal friend"
+
+msgid "Être aussi indulgent avec soi qu'avec les autres"
+msgstr "Be as kind to yourself as to others"
+
+msgid "Célébrer les petites réussites"
+msgstr "Celebrate small wins"
+
+msgid "Partager ses inquiétudes au lieu de les ressasser"
+msgstr "Share worries instead of dwelling on them"
+
+msgid "utilisateur"
+msgstr "user"
+
+msgid "partagé"
+msgstr "shared"
+
+msgid "colérique"
+msgstr "choleric"
+
+msgid "sanguin"
+msgstr "sanguine"
+
+msgid "flegmatique"
+msgstr "phlegmatic"
+
+msgid "mélancolique"
+msgstr "melancholic"
+
+msgid "durée (s)"
+msgstr "duration (s)"
+
+msgid "date"
+msgstr "date"
+
+msgid "résultat"
+msgstr "result"
+
+msgid "résultats"
+msgstr "results"
+
+msgid "anonyme"
+msgstr "anonymous"
+
+msgid "accueil"
+msgstr "home"
+
+msgid "test commencé"
+msgstr "test started"
+
+msgid "jour"
+msgstr "day"
+
+msgid "page"
+msgstr "page"
+
+msgid "nombre"
+msgstr "count"
+
+msgid "visite"
+msgstr "visit"
+
+msgid "visites"
+msgstr "visits"
+
+msgid "source"
+msgstr "source"
+
+msgid "langue"
+msgstr "language"
+
+msgid "appareil"
+msgstr "device"
+
+msgid "étape atteinte"
+msgstr "step reached"
+
+msgid "PDF téléchargé"
+msgstr "PDF downloaded"
+
+msgid "lien partagé ouvert"
+msgstr "shared link opened"
+
+msgid "type"
+msgstr "type"
+
+msgid "valeur"
+msgstr "value"
+
+msgid "compteur"
+msgstr "counter"
+
+msgid "compteurs"
+msgstr "counters"
+
+msgid "Profil de tempérament"
+msgstr "Temperament profile"
+
+#, python-format
+msgid "Test passé le %(date)s"
+msgstr "Test taken on %(date)s"
+
+#, python-format
+msgid "Tempérament dominant : <b>%(nom)s</b>"
+msgstr "Dominant temperament: <b>%(nom)s</b>"
+
+msgid "Points forts"
+msgstr "Strengths"
+
+msgid "Pistes de progression"
+msgstr "Room to grow"
+
+msgid ""
+"Ce test est un outil de réflexion personnelle, pas un diagnostic "
+"psychologique."
+msgstr ""
+"This test is a tool for self-reflection, not a psychological diagnosis."
+
+msgid ""
+"Je réussis là où d'autres échouent, non pas grâce à de meilleurs plans, mais "
+"parce que je persévère quand les autres se découragent et abandonnent."
+msgstr ""
+"I succeed where others fail, not because I make better plans, but because I "
+"keep going while others get discouraged and give up."
+
+msgid "Ma nature calme m'aide à rester serein face à l'agitation et au stress."
+msgstr ""
+"My calm nature helps me stay composed in the face of turmoil and stress."
+
+msgid ""
+"Quand je fais des projets, je pense avoir la capacité d'identifier assez "
+"précisément les obstacles et les dangers."
+msgstr ""
+"When I make plans, I think I can identify the obstacles and risks fairly "
+"accurately."
+
+msgid ""
+"L'enthousiasme de certaines personnes m'agace et je pense qu'il m'arrive de "
+"les « piquer »."
+msgstr ""
+"Some people's enthusiasm bothers me, and I think I sometimes \"needle\" them."
+
+msgid ""
+"D'habitude, j'attends que les autres engagent la conversation avec moi ou "
+"m'abordent."
+msgstr ""
+"I usually wait for others to start a conversation with me or come up to me."
+
+msgid ""
+"Mes aptitudes de leader sont le résultat de ma persévérance et de mes "
+"efforts. Ce n'est pas un don naturel."
+msgstr ""
+"My leadership skills come from perseverance and effort. They are not a "
+"natural gift."
+
+msgid ""
+"J'ai du mal à parler aux autres, mais il m'est facile de les évaluer et de "
+"les analyser."
+msgstr "I find it hard to talk to others, but easy to assess and analyse them."
+
+msgid ""
+"Je suis souvent en retard aux rendez-vous et je remarque que j'oublie les "
+"décisions qui ont été prises."
+msgstr ""
+"I am often late for meetings and notice that I forget the decisions that were"
+" made."
+
+msgid ""
+"Je n'ai pas énormément d'amis, mais je suis profondément attaché à ceux que "
+"j'ai."
+msgstr ""
+"I don't have a lot of friends, but I am deeply attached to the ones I have."
+
+msgid ""
+"Je suis influencé par les gens et les situations. Par exemple, si les autres "
+"sont travailleurs, je le suis aussi ; s'ils sont paresseux, je le deviens "
+"aussi."
+msgstr ""
+"I am influenced by people and situations. For example, if others are hard-"
+"working, so am I; if they are lazy, I get lazy too."
+
+msgid ""
+"Je sais toujours ce que j'ai à faire et je ne suis pas satisfait tant que mon"
+" travail n'est pas terminé."
+msgstr ""
+"I always know what I have to do, and I'm not satisfied until my work is "
+"finished."
+
+msgid ""
+"En général, je préfère les activités solitaires (comme la lecture) aux "
+"activités de groupe."
+msgstr ""
+"I generally prefer solitary activities (such as reading) to group activities."
+
+msgid ""
+"Je reviens sans cesse sur mes décisions, en me demandant si j'ai fait le bon "
+"choix."
+msgstr ""
+"I keep going back over decisions I've made, wondering if I made the right "
+"choice."
+
+msgid ""
+"Parfois, j'aide quelqu'un à contrecœur parce que je sais que je pourrais "
+"élaborer un plan meilleur et plus simple."
+msgstr ""
+"Sometimes I help someone reluctantly, because I know I could come up with a "
+"better and simpler plan."
+
+msgid "Je pense souvent aux personnes qui m'ont offensé. Je ne les oublie pas."
+msgstr "I often think about people who have insulted me. I don't forget them."
+
+msgid ""
+"J'aime profiter de la vie et il semble que mon attitude soit contagieuse pour"
+" mon entourage."
+msgstr ""
+"I enjoy life, and my attitude seems to rub off on the people around me."
+
+msgid "Je m'analyse souvent et je revis les événements du passé."
+msgstr "I often examine myself and relive past events."
+
+msgid ""
+"J'ai l'esprit vif et je suis capable de faire d'excellents plans, même à long"
+" terme."
+msgstr ""
+"I have a sharp mind and I can make very good plans, even long-term ones."
+
+msgid ""
+"Je serais peut-être plus sociable si je ne craignais pas d'être rejeté par "
+"les autres."
+msgstr ""
+"I might be more sociable if I weren't afraid that people would reject me."
+
+msgid "J'aime être là où il se passe quelque chose."
+msgstr "I like to be where things are happening."
+
+msgid "Je suis attristé quand les autres m'ignorent ou m'évitent."
+msgstr "I feel hurt when others ignore or avoid me."
+
+msgid ""
+"Certains disent que je suis né pour être un leader, à cause de ma tendance à "
+"prendre les commandes."
+msgstr ""
+"Some people say I was born to lead, because of my tendency to take charge."
+
+msgid "Je sais où je veux aller et, en général, je m'efforce d'y parvenir."
+msgstr "I know where I want to go and I usually make myself get there."
+
+msgid "En général, je n'oublie pas ceux qui m'ont offensé."
+msgstr "In general, I don't forget those who have offended me."
+
+msgid "Je m'émeus rapidement. Tout ce qui se passe autour de moi m'affecte."
+msgstr "I get emotional quickly. Everything that happens around me affects me."
+
+msgid ""
+"Il faut qu'il arrive quelque chose d'extraordinaire pour que je sois ému ou "
+"touché."
+msgstr ""
+"Something out of the ordinary has to happen for me to be moved or affected."
+
+msgid "Mes réactions émotionnelles sont équilibrées."
+msgstr "My emotional reactions are balanced."
+
+msgid ""
+"Quand je vois deux personnes rire, je me demande si elles ne se moquent pas "
+"de moi."
+msgstr ""
+"When I see two people laughing, I wonder whether they are laughing at me."
+
+msgid "Mon humeur est assez constante, sans trop d'oscillations."
+msgstr "My mood is fairly steady, without many ups and downs."
+
+msgid ""
+"Mes amis me décriraient comme quelqu'un de détendu, avec un tempérament "
+"équilibré."
+msgstr "My friends would describe me as relaxed, with an even temper."
+
+msgid ""
+"Je devrais mieux me connaître ; j'ai tendance à sous-estimer mes capacités."
+msgstr ""
+"I should get to know myself better; I tend to underestimate my abilities."
+
+msgid ""
+"Si je dois faire quelque chose, je le fais, aussi désagréable que ce soit."
+msgstr "If I have to do something, I do it, however unpleasant it is."
+
+msgid "Je pense souvent à mes rêves, mes espoirs et mes aspirations."
+msgstr "I often think about my dreams, hopes and aspirations."
+
+msgid "Je peux accepter mes échecs sans devenir déprimé ou en colère."
+msgstr ""
+"I can come to terms with my failures without becoming depressed or angry."
+
+msgid ""
+"Je me fais de nouveaux amis si facilement que j'ai tendance à oublier les "
+"anciens."
+msgstr "I make new friends so easily that I tend to forget the old ones."
+
+msgid ""
+"J'aime faire partie de différents groupes et avoir des centres d'intérêt "
+"variés."
+msgstr "I like being part of different groups and having varied interests."
+
+msgid "J'ai tendance à avoir des pensées pessimistes et sombres."
+msgstr "I tend to have pessimistic and gloomy thoughts."
+
+msgid "J'ai souvent du mal à terminer ce que j'ai commencé."
+msgstr "I often find it hard to finish what I've started."
+
+msgid "En société, je suis spontané et bavard."
+msgstr "In company, I am spontaneous and talkative."
+
+msgid "D'habitude, je ne me sens pas à l'aise en groupe."
+msgstr "I usually don't feel at ease in a group."
+
+msgid "J'aime les gens et j'ai tendance à toujours vouloir être entouré."
+msgstr "I like people and I tend to always want to be around them."
+
+msgid "Je pense que je ne devrais pas être aussi capricieux et sensible."
+msgstr "I think I shouldn't be so moody and sensitive."
+
+msgid "Je suis généralement sur la défensive, plutôt qu'offensif."
+msgstr "I am usually defensive rather than offensive."
+
+msgid "Parfois, je songe à me venger du mal que l'on m'a fait."
+msgstr ""
+"Sometimes I think about getting back at people for the wrong they have done "
+"me."
+
+msgid "Les obstacles me rendent encore plus déterminé."
+msgstr "Obstacles make me even more determined."
+
+msgid "J'ai une vie intérieure profonde."
+msgstr "I have a deep inner life."
+
+msgid "J'aime organiser mes projets à l'avance."
+msgstr "I like to organise my plans in advance."
+
+msgid ""
+"Je suis amical. Je suis plein de vie et j'aime croquer la vie à pleines "
+"dents."
+msgstr "I am friendly. I am full of life and I love living."
+
+msgid "Il semble que je sois, par nature, un assez bon médiateur."
+msgstr "It seems that, by nature, I am a fairly good peacemaker."
+
+msgid "Mes amis me considèrent comme quelqu'un de diplomate."
+msgstr "My friends consider me a tactful person."
+
+msgid "Je suis assez indulgent envers les autres."
+msgstr "I am fairly tolerant of others."
+
+msgid "D'habitude, j'organise très bien mon travail."
+msgstr "I usually organise my work very well."
+
+msgid ""
+"Quand les choses tournent mal, je n'abandonne pas ; au contraire, je suis "
+"plus déterminé à les mener à bien."
+msgstr ""
+"When things go wrong, I don't give up; I become even more determined to see "
+"them through."
+
+msgid "J'ai le don de résoudre les problèmes."
+msgstr "I have a gift for solving problems."
+
+msgid "Je suis calme, paisible et équilibré."
+msgstr "I am calm, quiet and balanced."
+
+msgid "J'ai tendance à me vexer très facilement."
+msgstr "I tend to feel hurt very easily."
+
+msgid "Je me considère comme une personne sociable et de bonne humeur."
+msgstr "I consider myself a sociable, good-humoured person."
+
+msgid "J'ai tendance à m'apitoyer sur mon sort."
+msgstr "I tend to feel sorry for myself."
+
+msgid "Je suis quelqu'un d'assez courageux en public."
+msgstr "I am fairly confident in public."
+
+msgid "L'un de mes points forts est ma forte volonté."
+msgstr "One of my strong points is my strong will."
+
+msgid "Je me sens très bien quand je participe à des fêtes ou célébrations."
+msgstr "I feel great when I take part in parties and celebrations."
+
+msgid "En général, il m'est facile de me faire de nouveaux amis."
+msgstr "I usually find it easy to make new friends."
+
+msgid "Mon style de vie est rapide, vif et actif."
+msgstr "My lifestyle is fast, hurried and active."
+
+msgid "Je dois apprendre à ne pas m'inquiéter autant."
+msgstr "I need to learn not to worry so much."
+
+msgid "D'habitude, j'agis et je parle lentement et calmement."
+msgstr "I usually act and speak slowly and calmly."
+
+msgid "J'ai tendance à ressasser les mêmes choses."
+msgstr "I tend to dwell on the same things over and over."
+
+msgid "Je suis quelqu'un avec qui il est assez facile de s'entendre."
+msgstr "I am someone others get along with fairly easily."
+
+msgid "En règle générale, je finis ce que je commence."
+msgstr "As a rule, I finish what I start."
+
+msgid "Il est rare que je sois bouleversé."
+msgstr "I don't often get upset."
+
+msgid "Je manque rarement de mots."
+msgstr "I am rarely at a loss for words."
+
+msgid "D'habitude, je profite pleinement de la vie."
+msgstr "I usually enjoy life to the full."
+
+msgid "Mes amis diraient que je suis extraverti (ouvert)."
+msgstr "My friends would say I am an extrovert (outgoing)."
+
+msgid "Je suis souvent enclin à m'auto-analyser."
+msgstr "I am often inclined to analyse myself."
+
+msgid "Les tâches inachevées me dérangent beaucoup."
+msgstr "Unfinished tasks bother me quite a lot."
+
+msgid "Je ne me mets pas facilement en colère."
+msgstr "I don't lose my temper easily."
+
+msgid "D'habitude, je travaille dur et avec persévérance."
+msgstr "I usually work hard and with perseverance."
+
+msgid "Je n'aime pas les personnes qui s'opposent à moi."
+msgstr "I don't like people who oppose me."
+
+msgid ""
+"Il m'arrive rarement de me mettre en colère ou d'être submergé par mes "
+"émotions."
+msgstr "I rarely get angry or let my emotions take over."
+
+msgid "J'ai du mal à me faire de nouveaux amis."
+msgstr "I find it hard to make new friends."
+
+msgid "Je ne devrais peut-être pas être aussi paresseux."
+msgstr "Maybe I shouldn't be so lazy."
+
+msgid "Page introuvable"
+msgstr "Page not found"
+
+msgid "Ce lien n'existe pas ou le résultat n'est plus partagé."
+msgstr "This link doesn't exist or the result is no longer shared."
+
+msgid "Retour à l'accueil"
+msgstr "Back to home"
+
+msgid "Pas encore de données."
+msgstr "No data yet."
+
+msgid "Statistiques"
+msgstr "Statistics"
+
+msgid "Accueil"
+msgstr "Home"
+
+msgid ""
+"Chiffres agrégés sur l'ensemble des tests. Aucune donnée personnelle n'est "
+"affichée."
+msgstr "Aggregated figures across all tests. No personal data is shown."
+
+msgid "Tests passés"
+msgstr "Tests taken"
+
+#, python-format
+msgid "%(derniers_30j)s ces 30 derniers jours"
+msgstr "%(derniers_30j)s in the last 30 days"
+
+#, python-format
+msgid "%(visites_30j)s ces 30 derniers jours"
+msgstr "%(visites_30j)s in the last 30 days"
+
+#, python-format
+msgid "%(commences_30j)s ces 30 derniers jours"
+msgstr "%(commences_30j)s in the last 30 days"
+
+msgid "Taux de complétion"
+msgstr "Completion rate"
+
+msgid "terminés / commencés"
+msgstr "completed / started"
+
+msgid "Durée médiane"
+msgstr "Median duration"
+
+#, python-format
+msgid "sur %(n)s test"
+msgid_plural "sur %(n)s tests"
+msgstr[0] "out of %(n)s test"
+msgstr[1] "out of %(n)s tests"
+
+msgid "PDF téléchargés"
+msgstr "PDFs downloaded"
+
+msgid "Résultats partagés"
+msgstr "Shared results"
+
+#, python-format
+msgid "liens ouverts %(liens_ouverts)s fois"
+msgstr "links opened %(liens_ouverts)s times"
+
+msgid "Sans compte"
+msgstr "Without an account"
+
+#, python-format
+msgid "%(p)s %% des tests faits avec un compte"
+msgstr "%(p)s %% of tests taken with an account"
+
+msgid "Les 30 derniers jours"
+msgstr "Last 30 days"
+
+msgid "Visites, tests commencés et terminés par jour"
+msgstr "Visits, tests started and completed per day"
+
+msgid "Où les gens s'arrêtent"
+msgstr "Where people drop off"
+
+msgid "Part des personnes arrivées à l'étape 1 qui atteignent chaque étape."
+msgstr "Share of people who reached step 1 and then reach each step."
+
+msgid "D'où viennent les visiteurs"
+msgstr "Where visitors come from"
+
+msgid "Langue affichée"
+msgstr "Language shown"
+
+msgid "Appareil"
+msgstr "Device"
+
+msgid ""
+"Comptés à l'arrivée sur le site (venant d'un autre site, d'une appli ou d'un "
+"lien direct), sans cookie ni adresse IP. Les robots et les comptes admin ne "
+"sont pas comptés."
+msgstr ""
+"Counted when people arrive on the site (from another site, an app or a direct"
+" link), without cookies or IP addresses. Bots and admin accounts are not "
+"counted."
+
+msgid "Durée du test"
+msgstr "Test duration"
+
+msgid "Comptes"
+msgstr "Accounts"
+
+msgid "Comptes créés"
+msgstr "Accounts created"
+
+msgid "Ces 30 derniers jours"
+msgstr "Last 30 days"
+
+msgid "Ont refait le test"
+msgstr "Took the test again"
+
+msgid "Tests par compte (moyenne)"
+msgstr "Tests per account (average)"
+
+msgid "Par tempérament"
+msgstr "By temperament"
+
+msgid "Tempérament"
+msgstr "Temperament"
+
+msgid "Score moyen"
+msgstr "Average score"
+
+msgid "Dominant chez"
+msgstr "Dominant for"
+
+msgid "Tests par mois"
+msgstr "Tests per month"
+
+msgid "Mois"
+msgstr "Month"
+
+msgid "Afficher le mot de passe"
+msgstr "Show password"
+
+msgid "Afficher"
+msgstr "Show"
+
+msgid "Créer un compte"
+msgstr "Create an account"
+
+msgid ""
+"Un nom d'utilisateur et un mot de passe suffisent. Les tests passés sans "
+"compte sur cet appareil y seront ajoutés."
+msgstr ""
+"A username and a password are all you need. Tests taken without an account on"
+" this device will be added to it."
+
+msgid "Créer mon compte"
+msgstr "Create my account"
+
+msgid "Déjà inscrit ?"
+msgstr "Already registered?"
+
+msgid "Se connecter"
+msgstr "Log in"
+
+msgid "Connexion"
+msgstr "Log in"
+
+msgid ""
+"Le compte sert uniquement à garder l'historique de vos tests. Le test lui-"
+"même est accessible sans compte."
+msgstr ""
+"The account is only used to keep a history of your tests. The test itself is "
+"open to everyone."
+
+msgid "Pas encore de compte ?"
+msgstr "No account yet?"
+
+msgid "Graphique radar du profil"
+msgstr "Profile radar chart"
+
+msgid "Test de personnalité"
+msgstr "Personality test"
+
+msgid "Quel est votre tempérament ?"
+msgstr "What's your temperament?"
+
+#, python-format
+msgid ""
+"Colérique, sanguin, flegmatique ou mélancolique : répondez à %(nb_questions)s"
+" affirmations simples et découvrez le mélange qui vous ressemble."
+msgstr ""
+"Choleric, sanguine, phlegmatic or melancholic: answer %(nb_questions)s simple"
+" statements and discover the mix that fits you."
+
+msgid "Commencer le test"
+msgstr "Start the test"
+
+msgid "Environ 10 minutes · sans inscription"
+msgstr "About 10 minutes · no sign-up"
+
+msgid "Comment ça marche"
+msgstr "How it works"
+
+#, python-format
+msgid "%(nb_etapes)s courtes étapes"
+msgstr "%(nb_etapes)s short steps"
+
+msgid ""
+"10 affirmations par écran. Répondez Oui ou Non, sans trop réfléchir : la "
+"première impression est souvent la bonne."
+msgstr ""
+"10 statements per screen. Answer Yes or No without overthinking: your first "
+"impression is usually right."
+
+msgid "Votre profil"
+msgstr "Your profile"
+
+msgid ""
+"Un graphique montre la part de chaque tempérament, avec une explication de "
+"votre profil dominant, ses points forts et quelques conseils."
+msgstr ""
+"A chart shows the share of each temperament, with an explanation of your "
+"dominant profile, its strengths and a few tips."
+
+msgid "À garder ou partager"
+msgstr "Keep it or share it"
+
+msgid ""
+"Téléchargez le résultat en PDF ou partagez-le par lien. Avec un compte, vous "
+"suivez aussi son évolution dans le temps."
+msgstr ""
+"Download your result as a PDF or share it with a link. With an account, you "
+"can also follow how it changes over time."
+
+msgid "Les quatre tempéraments"
+msgstr "The four temperaments"
+
+msgid "Je fais le test"
+msgstr "Take the test"
+
+msgid ""
+"Découvrez votre tempérament en 80 questions : colérique, sanguin, flegmatique"
+" ou mélancolique."
+msgstr ""
+"Discover your temperament in 80 questions: choleric, sanguine, phlegmatic or "
+"melancholic."
+
+msgid "Aller au contenu"
+msgstr "Skip to content"
+
+msgid "Navigation principale"
+msgstr "Main navigation"
+
+msgid "Le test"
+msgstr "The test"
+
+msgid "Mes résultats"
+msgstr "My results"
+
+msgid "Déconnexion"
+msgstr "Log out"
+
+msgid "Changer de thème clair / sombre"
+msgstr "Switch light / dark theme"
+
+msgid "Un outil de réflexion personnelle, pas un diagnostic psychologique."
+msgstr "A tool for self-reflection, not a psychological diagnosis."
+
+msgid "Code source sur GitHub"
+msgstr "Source code on GitHub"
+
+#, python-format
+msgid "Bonjour %(nom)s"
+msgstr "Hello %(nom)s"
+
+msgid "Vous n'avez pas encore passé le test."
+msgstr "You haven't taken the test yet."
+
+msgid "Évolution dans le temps"
+msgstr "Change over time"
+
+msgid "Évolution des pourcentages de chaque tempérament, test après test"
+msgstr "How each temperament percentage changes, test after test"
+
+msgid ""
+"Le graphique apparaîtra dès votre deuxième test. Repassez-le dans quelques "
+"mois pour voir ce qui change."
+msgstr ""
+"The chart will appear after your second test. Take it again in a few months "
+"to see what changes."
+
+msgid "Tous mes tests"
+msgstr "All my tests"
+
+msgid "Refaire le test"
+msgstr "Retake the test"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Dominant"
+msgstr "Dominant"
+
+msgid "Col."
+msgstr "Cho."
+
+msgid "San."
+msgstr "San."
+
+msgid "Fle."
+msgstr "Phl."
+
+msgid "Mél."
+msgstr "Mel."
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Supprimer ce résultat ?"
+msgstr "Delete this result?"
+
+msgid "Supprimer"
+msgstr "Delete"
+
+msgid ""
+"Pour chaque affirmation, choisissez Oui si elle vous ressemble, Non sinon. Il"
+" n'y a pas de bonne ou de mauvaise réponse : fiez-vous à votre première "
+"impression."
+msgstr ""
+"For each statement, choose Yes if it sounds like you, No if it doesn't. There"
+" are no right or wrong answers: trust your first impression."
+
+msgid ""
+"Vos réponses sont gardées sur cet appareil : vous pouvez fermer la page et "
+"reprendre plus tard."
+msgstr ""
+"Your answers are kept on this device: you can close the page and come back "
+"later."
+
+msgid "Questions répondues"
+msgstr "Questions answered"
+
+#, python-format
+msgid "Il manque une réponse, signalée en rouge ci-dessous."
+msgid_plural "Il manque %(n)s réponses, signalées en rouge ci-dessous."
+msgstr[0] "One answer is missing, highlighted in red below."
+msgstr[1] "%(n)s answers are missing, highlighted in red below."
+
+msgid "Répondez à toutes les questions de cette étape pour continuer."
+msgstr "Answer every question on this step to continue."
+
+#, python-format
+msgid "Étape %(n)s sur %(total)s"
+msgstr "Step %(n)s of %(total)s"
+
+msgid "Oui"
+msgstr "Yes"
+
+msgid "Non"
+msgstr "No"
+
+msgid "Précédent"
+msgstr "Back"
+
+msgid "Suivant"
+msgstr "Next"
+
+msgid "Voir mon résultat"
+msgstr "See my result"
+
+msgid "Résultat"
+msgstr "Result"
+
+msgid "Votre résultat"
+msgstr "Your result"
+
+msgid "Résultat partagé"
+msgstr "Shared result"
+
+#, python-format
+msgid "Tempérament dominant : <span class=\"accent\">%(nom)s</span>"
+msgstr "Dominant temperament: <span class=\"accent\">%(nom)s</span>"
+
+msgid "Votre mélange"
+msgstr "Your mix"
+
+msgid "Télécharger en PDF"
+msgstr "Download PDF"
+
+msgid "Lien public"
+msgstr "Public link"
+
+msgid "Copié !"
+msgstr "Copied!"
+
+msgid "Copier"
+msgstr "Copy"
+
+msgid "Arrêter le partage"
+msgstr "Stop sharing"
+
+msgid "Créer un lien de partage"
+msgstr "Create a share link"
+
+msgid "Voir mon évolution"
+msgstr "See my progress"
+
+msgid "Faire le test moi aussi"
+msgstr "Take the test myself"
+
+msgid "Garder ce résultat ?"
+msgstr "Keep this result?"
+
+msgid ""
+"Créez un compte gratuit : ce test y sera ajouté automatiquement et vous "
+"pourrez suivre l'évolution de votre profil."
+msgstr ""
+"Create a free account: this test will be added to it automatically and you "
+"can follow how your profile changes."
+
+msgid "J'ai déjà un compte"
+msgstr "I already have an account"
+
+msgid "Le lien public est actif. Vous pouvez le copier et l'envoyer."
+msgstr "The public link is active. You can copy it and send it."
+
+msgid "Le résultat n'est plus partagé."
+msgstr "The result is no longer shared."
+
+msgid "Le résultat a été supprimé."
+msgstr "The result has been deleted."
+
+msgid "Bienvenue ! Votre compte est créé."
+msgstr "Welcome! Your account has been created."
+
+msgid "Français"
+msgstr "French"
+
+msgid "English"
+msgstr "English"
+
+msgid "Română"
+msgstr "Romanian"
+
+#~ msgid "Partagés"
+#~ msgstr "Shared"
+
+#~ msgid "Fréquentation"
+#~ msgstr "Traffic"
+
+#~ msgid "Accueil, 30 derniers jours"
+#~ msgstr "Home, last 30 days"

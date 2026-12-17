@@ -1,0 +1,93 @@
+{% extends "temperament/base.html" %}
+{% load i18n %}
+{% block titre %}{% translate "Résultat" %} : {{ dominant.nom }} · {% translate "Test de tempérament" %}{% endblock %}
+{% block tete %}{% if not proprietaire %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
+{% block contenu %}
+<div class="conteneur">
+  <header class="resultat__entete">
+    <p class="surtitre">
+      {% if proprietaire %}{% translate "Votre résultat" %}{% else %}{% translate "Résultat partagé" %}{% endif %}
+      · {{ resultat.date|date:"DATE_FORMAT" }}
+    </p>
+    <h1>{% blocktranslate with nom=dominant.nom %}Tempérament dominant : <span class="accent">{{ nom }}</span>{% endblocktranslate %}</h1>
+    <p class="mots-cles mots-cles--grand" style="--c: {{ dominant.couleur }}">{{ dominant.mots_cles|join:" · " }}</p>
+  </header>
+
+  <div class="resultat__grille">
+    <section class="carte" aria-labelledby="titre-profil">
+      <h2 id="titre-profil">{% translate "Votre mélange" %}</h2>
+      {% include "temperament/_radar.html" %}
+      <ul class="barres">
+        {% for b in barres %}
+          <li style="--c: {{ b.couleur }}">
+            <span class="barres__nom">{{ b.nom }}</span>
+            <span class="barres__piste"><span style="width: {{ b.valeur|floatformat:0 }}%"></span></span>
+            <span class="barres__valeur">{{ b.valeur|floatformat:0 }} %</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="carte carte--accent" style="--c: {{ dominant.couleur }}" aria-labelledby="titre-dominant">
+      <h2 id="titre-dominant">{{ dominant.titre }}</h2>
+      <p>{{ dominant.description }}</p>
+      <div class="deux-colonnes">
+        <div>
+          <h3>{% translate "Points forts" %}</h3>
+          <ul class="liste-puces">{% for f in dominant.forces %}<li>{{ f }}</li>{% endfor %}</ul>
+        </div>
+        <div>
+          <h3>{% translate "Pistes de progression" %}</h3>
+          <ul class="liste-puces">{% for c in dominant.conseils %}<li>{{ c }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="carte actions-resultat" aria-labelledby="titre-actions">
+    <h2 id="titre-actions" class="visuellement-cache">{% translate "Actions" %}</h2>
+    <a class="bouton" href="{% url 'pdf' resultat.jeton %}">{% translate "Télécharger en PDF" %}</a>
+
+    {% if proprietaire %}
+      {% if resultat.public %}
+        <div class="partage">
+          <label for="lien-public">{% translate "Lien public" %}</label>
+          <div class="partage__ligne">
+            <input id="lien-public" type="text" readonly value="{{ lien_public }}">
+            <button type="button" class="bouton bouton--secondaire" data-copier="#lien-public"
+                    data-copie-ok="{% translate 'Copié !' %}">{% translate "Copier" %}</button>
+          </div>
+          <form method="post" action="{% url 'partager' resultat.jeton %}">{% csrf_token %}
+            <input type="hidden" name="public" value="0">
+            <button type="submit" class="lien">{% translate "Arrêter le partage" %}</button>
+          </form>
+        </div>
+      {% else %}
+        <form method="post" action="{% url 'partager' resultat.jeton %}">{% csrf_token %}
+          <input type="hidden" name="public" value="1">
+          <button type="submit" class="bouton bouton--secondaire">{% translate "Créer un lien de partage" %}</button>
+        </form>
+      {% endif %}
+
+      {% if user.is_authenticated %}
+        <a class="bouton bouton--secondaire" href="{% url 'historique' %}">{% translate "Voir mon évolution" %}</a>
+      {% endif %}
+    {% else %}
+      <a class="bouton bouton--secondaire" href="{% url 'questionnaire' %}">{% translate "Faire le test moi aussi" %}</a>
+    {% endif %}
+  </section>
+
+  {% if proprietaire and not user.is_authenticated %}
+    <aside class="carte encart">
+      <div>
+        <h2>{% translate "Garder ce résultat ?" %}</h2>
+        <p>{% translate "Créez un compte gratuit : ce test y sera ajouté automatiquement et vous pourrez suivre l'évolution de votre profil." %}</p>
+      </div>
+      <div class="encart__actions">
+        <a class="bouton" href="{% url 'inscription' %}?next={{ request.path|urlencode }}">{% translate "Créer un compte" %}</a>
+        <a class="lien" href="{% url 'login' %}?next={{ request.path|urlencode }}">{% translate "J'ai déjà un compte" %}</a>
+      </div>
+    </aside>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,71 @@
+{% extends "temperament/base.html" %}
+{% load i18n outils %}
+{% block titre %}{% translate "Le test" %} · {% translate "Test de tempérament" %}{% endblock %}
+{% block contenu %}
+<div class="conteneur conteneur--etroit">
+  <form method="post" class="quiz" data-quiz data-url-etape="{% url 'etape_atteinte' %}" novalidate>
+    {% csrf_token %}
+    <input type="hidden" name="duree" value="" data-duree>
+
+    <div class="quiz__entete">
+      <h1>{% translate "Le test" %}</h1>
+      <p class="quiz__consigne">
+        {% translate "Pour chaque affirmation, choisissez Oui si elle vous ressemble, Non sinon. Il n'y a pas de bonne ou de mauvaise réponse : fiez-vous à votre première impression." %}
+      </p>
+      <p class="indication" data-sauvegarde hidden>{% translate "Vos réponses sont gardées sur cet appareil : vous pouvez fermer la page et reprendre plus tard." %}</p>
+    </div>
+
+    <div class="progression" data-progression hidden>
+      <div class="progression__texte">
+        <span data-etape-texte aria-live="polite"></span>
+        <span data-compteur></span>
+      </div>
+      <div class="progression__barre" role="progressbar" aria-valuemin="0" aria-valuemax="{{ nb_questions }}" aria-valuenow="0"
+           aria-label="{% translate 'Questions répondues' %}" data-barre><span></span></div>
+    </div>
+
+    {% if manquantes %}
+      <div class="message message--error" role="alert" data-erreur-serveur>
+        {% blocktranslate count n=manquantes|length %}Il manque une réponse, signalée en rouge ci-dessous.{% plural %}Il manque {{ n }} réponses, signalées en rouge ci-dessous.{% endblocktranslate %}
+      </div>
+    {% endif %}
+
+    <p class="message message--error" role="alert" data-erreur hidden>
+      {% translate "Répondez à toutes les questions de cette étape pour continuer." %}
+    </p>
+
+    {% for etape in etapes %}
+      <fieldset class="etape" data-etape="{{ forloop.counter }}">
+        <legend class="etape__titre">
+          {% blocktranslate with n=forloop.counter total=nb_etapes %}Étape {{ n }} sur {{ total }}{% endblocktranslate %}
+        </legend>
+        <ol class="questions" start="{{ etape.0.0 }}">
+          {% for num, texte in etape %}
+            {% with rep=reponses|cle:num %}
+            <li class="question{% if num in manquantes %} question--manquante{% endif %}" data-question>
+              <p class="question__texte" id="q{{ num }}-texte"><span class="question__num">{{ num }}.</span> {{ texte }}</p>
+              <div class="choix" role="radiogroup" aria-labelledby="q{{ num }}-texte">
+                <label class="choix__option">
+                  <input type="radio" name="q{{ num }}" value="oui" {% if rep is True %}checked{% endif %}>
+                  <span>{% translate "Oui" %}</span>
+                </label>
+                <label class="choix__option">
+                  <input type="radio" name="q{{ num }}" value="non" {% if rep is False %}checked{% endif %}>
+                  <span>{% translate "Non" %}</span>
+                </label>
+              </div>
+            </li>
+            {% endwith %}
+          {% endfor %}
+        </ol>
+      </fieldset>
+    {% endfor %}
+
+    <div class="quiz__navigation">
+      <button type="button" class="bouton bouton--secondaire" data-precedent hidden>← {% translate "Précédent" %}</button>
+      <button type="button" class="bouton" data-suivant hidden>{% translate "Suivant" %} →</button>
+      <button type="submit" class="bouton" data-envoyer>{% translate "Voir mon résultat" %}</button>
+    </div>
+  </form>
+</div>
+{% endblock %}

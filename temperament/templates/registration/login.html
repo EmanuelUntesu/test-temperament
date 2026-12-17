@@ -1,0 +1,19 @@
+{% extends "temperament/base.html" %}
+{% load i18n %}
+{% block titre %}{% translate "Connexion" %} · {% translate "Test de tempérament" %}{% endblock %}
+{% block contenu %}
+<div class="conteneur conteneur--formulaire">
+  <div class="carte">
+    <h1>{% translate "Connexion" %}</h1>
+    <p class="indication">{% translate "Le compte sert uniquement à garder l'historique de vos tests. Le test lui-même est accessible sans compte." %}</p>
+    <form method="post" class="formulaire">
+      {% csrf_token %}
+      {% include "registration/_formulaire.html" %}
+      <input type="hidden" name="next" value="{{ next }}">
+      <button type="submit" class="bouton bouton--plein">{% translate "Se connecter" %}</button>
+    </form>
+    <p class="centre">{% translate "Pas encore de compte ?" %}
+      <a href="{% url 'inscription' %}{% if next %}?next={{ next|urlencode }}{% endif %}">{% translate "Créer un compte" %}</a></p>
+  </div>
+</div>
+{% endblock %}

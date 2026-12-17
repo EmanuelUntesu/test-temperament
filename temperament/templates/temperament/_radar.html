@@ -1,0 +1,13 @@
+{% load i18n l10n %}
+{% localize off %}
+<svg class="radar" viewBox="0 0 {{ radar.taille }} {{ radar.taille }}" role="img" aria-labelledby="radar-titre">
+  <title id="radar-titre">{% translate "Graphique radar du profil" %} : {% for a in radar.axes %}{{ a.nom }} {{ a.valeur|floatformat:0 }} %{% if not forloop.last %}, {% endif %}{% endfor %}</title>
+  {% for poly in radar.grille %}<polygon class="radar__grille" points="{{ poly }}"/>{% endfor %}
+  {% for a in radar.axes %}<line class="radar__axe" x1="{{ radar.cx }}" y1="{{ radar.cy }}" x2="{{ a.x }}" y2="{{ a.y }}"/>{% endfor %}
+  <polygon class="radar__forme" points="{{ radar.forme }}"/>
+  {% for a in radar.axes %}
+    <circle cx="{{ a.px }}" cy="{{ a.py }}" r="5" fill="{{ a.couleur }}" class="radar__point"/>
+    <text x="{{ a.lx }}" y="{{ a.ly }}" text-anchor="{{ a.ancre }}" class="radar__etiquette">{{ a.nom }}</text>
+  {% endfor %}
+</svg>
+{% endlocalize %}

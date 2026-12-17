@@ -1,0 +1,6 @@
+# Caddy obtient et renouvelle tout seul le certificat Let's Encrypt.
+# Il faut que le domaine pointe vers votre IP publique et que les ports 80/443 soient redirigés vers le LXC.
+{$DOMAINE} {
+	encode gzip
+	reverse_proxy web:8000
+}

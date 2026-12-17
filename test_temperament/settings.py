@@ -1,120 +1,145 @@
 import os
 from pathlib import Path
+
 from django.utils.translation import gettext_lazy as _
 from dotenv import load_dotenv
 
-# Charger les variables d'environnement depuis le fichier .env
 load_dotenv()
 
-# --- CHEMINS DE BASE ---
 BASE_DIR = Path(__file__).resolve().parent.parent
-LOCALE_PATHS = [BASE_DIR / 'locale']
 
-# --- SÉCURITÉ ---
-# Lecture de la clé secrète. Ne JAMAIS l'exposer sur GitHub.
-SECRET_KEY = os.getenv('SECRET_KEY', 'django-insecure-default-change-me-in-production')
 
-# DEBUG est False par défaut en production.
-DEBUG = os.getenv('DEBUG', 'False') == 'True'
+def env_bool(nom, defaut=False):
+    return os.getenv(nom, str(defaut)).strip().lower() in ("1", "true", "yes", "oui")
 
-# Liste des hôtes autorisés (IP du NAS, domaine, etc.)
-ALLOWED_HOSTS = os.getenv('ALLOWED_HOSTS', '127.0.0.1,localhost').split(',')
 
-# --- APPLICATIONS ---
+def env_liste(nom, defaut=""):
+    return [x.strip() for x in os.getenv(nom, defaut).split(",") if x.strip()]
+
+
+# --- Sécurité ---
+DEBUG = env_bool("DEBUG")
+SECRET_KEY = os.getenv("SECRET_KEY", "")
+if not SECRET_KEY:
+    if not DEBUG:
+        raise RuntimeError("SECRET_KEY manquante dans le fichier .env")
+    SECRET_KEY = "cle-de-dev-uniquement"
+
+ALLOWED_HOSTS = env_liste("ALLOWED_HOSTS", "127.0.0.1,localhost")
+# Exemple : https://temperament.mondomaine.fr
+CSRF_TRUSTED_ORIGINS = env_liste("CSRF_TRUSTED_ORIGINS")
+
 INSTALLED_APPS = [
-    'django.contrib.admin',
-    'django.contrib.auth',
-    'django.contrib.contenttypes',
-    'django.contrib.sessions',
-    'django.contrib.messages',
-    'django.contrib.staticfiles',
-    'quizz', # Ton application
+    "django.contrib.admin",
+    "django.contrib.auth",
+    "django.contrib.contenttypes",
+    "django.contrib.sessions",
+    "django.contrib.messages",
+    "django.contrib.staticfiles",
+    "temperament",
 ]
 
-# --- MIDDLEWARE ---
 MIDDLEWARE = [
-    'django.middleware.security.SecurityMiddleware',
-    'whitenoise.middleware.WhiteNoiseMiddleware', # Pour servir les fichiers statiques sans DEBUG
-    'django.contrib.sessions.middleware.SessionMiddleware',
-    'django.middleware.locale.LocaleMiddleware',  
-    'django.middleware.common.CommonMiddleware',
-    'django.middleware.csrf.CsrfViewMiddleware',
-    'django.contrib.auth.middleware.AuthenticationMiddleware',
-    'django.contrib.messages.middleware.MessageMiddleware',
-    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
+    "django.contrib.sessions.middleware.SessionMiddleware",
+    "temperament.middleware.LangueMiddleware",
+    "django.middleware.common.CommonMiddleware",
+    "django.middleware.csrf.CsrfViewMiddleware",
+    "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "django.contrib.messages.middleware.MessageMiddleware",
+    "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 
-# --- TEMPLATES ---
+ROOT_URLCONF = "test_temperament.urls"
+WSGI_APPLICATION = "test_temperament.wsgi.application"
+
 TEMPLATES = [
     {
-        'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
-        'APP_DIRS': True,
-        'OPTIONS': {
-            'context_processors': [
-                'django.template.context_processors.debug',
-                'django.template.context_processors.request',
-                'django.contrib.auth.context_processors.auth',
-                'django.contrib.messages.context_processors.messages',
-                'django.template.context_processors.i18n',
+        "BACKEND": "django.template.backends.django.DjangoTemplates",
+        "DIRS": [],
+        "APP_DIRS": True,
+        "OPTIONS": {
+            "context_processors": [
+                "django.template.context_processors.request",
+                "django.template.context_processors.i18n",
+                "django.contrib.auth.context_processors.auth",
+                "django.contrib.messages.context_processors.messages",
             ],
         },
     },
 ]
 
-# --- BASE DE DONNÉES ---
+# --- Base de données ---
+# SQLite suffit largement ici. Le dossier data/ est monté en volume dans Docker.
+DATA_DIR = Path(os.getenv("DATA_DIR", BASE_DIR / "data"))
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
 DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+    "default": {
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": DATA_DIR / "db.sqlite3",
     }
 }
+DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
-# --- VALIDATION DES MOTS DE PASSE ---
 AUTH_PASSWORD_VALIDATORS = [
-    {'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator'},
-    {'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator'},
-    {'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator'},
-    {'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator'},
+    {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
+    {"NAME": "django.contrib.auth.password_validation.MinimumLengthValidator"},
+    {"NAME": "django.contrib.auth.password_validation.CommonPasswordValidator"},
+    {"NAME": "django.contrib.auth.password_validation.NumericPasswordValidator"},
 ]
 
-# --- REDIRECTIONS AUTHENTIFICATION ---
-LOGIN_REDIRECT_URL = '/quizz/rezultate/'
-LOGOUT_REDIRECT_URL = '/accounts/login/'
+LOGIN_URL = "login"
+LOGIN_REDIRECT_URL = "historique"
+LOGOUT_REDIRECT_URL = "accueil"
 
-# --- INTERNATIONALISATION ---
-LANGUAGE_CODE = 'ro'  
+# --- Langues ---
+# Le français est la langue source. La langue du navigateur est détectée,
+# et sans français ni roumain on passe en anglais (voir temperament/middleware.py).
+LANGUAGE_CODE = "fr"
 LANGUAGES = [
-    ('ro', _('Română')),
-    ('fr', _('Français')),
+    ("fr", _("Français")),
+    ("en", _("English")),
+    ("ro", _("Română")),
 ]
-
+LOCALE_PATHS = [BASE_DIR / "locale"]
 USE_I18N = True
+TIME_ZONE = os.getenv("TIME_ZONE", "Europe/Paris")
 USE_TZ = True
-LANGUAGE_COOKIE_NAME = 'django_language'
 
-# --- FICHIERS STATIQUES (WhiteNoise) ---
-STATIC_URL = 'static/'
-STATIC_ROOT = BASE_DIR / 'staticfiles'
-# Utilise WhiteNoise pour la compression et le cache des fichiers statiques
-STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+# --- Fichiers statiques ---
+STATIC_URL = "static/"
+STATIC_ROOT = BASE_DIR / "staticfiles"
+STORAGES = {
+    "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"
+        if not DEBUG
+        else "django.contrib.staticfiles.storage.StaticFilesStorage"
+    },
+}
 
-# --- CONFIGURATION URL ET WSGI ---
-ROOT_URLCONF = 'test_temperament.urls'
-WSGI_APPLICATION = 'test_temperament.wsgi.application'
+# Police utilisée pour le PDF (accents roumains compris)
+PDF_POLICE = os.getenv("PDF_POLICE", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
+PDF_POLICE_GRAS = os.getenv("PDF_POLICE_GRAS", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 
-# --- PARAMÈTRES DE SÉCURITÉ PROXY (Synology Reverse Proxy) ---
-# Indique à Django qu'il est derrière un proxy inverse
+# --- Derrière un reverse proxy (Caddy, Nginx Proxy Manager...) ---
 USE_X_FORWARDED_HOST = True
-SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
-# --- SÉCURITÉ RENFORCÉE EN PRODUCTION ---
 if not DEBUG:
-    SECURE_SSL_REDIRECT = True # Redirige tout le trafic HTTP vers HTTPS
-    SESSION_COOKIE_SECURE = True # Cookies de session uniquement via HTTPS
-    CSRF_COOKIE_SECURE = True # Cookies CSRF uniquement via HTTPS
-    SECURE_BROWSER_XSS_FILTER = True
+    SECURE_SSL_REDIRECT = env_bool("FORCER_HTTPS", True)
+    SECURE_REDIRECT_EXEMPT = [r"^sante/$"]
+    SESSION_COOKIE_SECURE = SECURE_SSL_REDIRECT
+    CSRF_COOKIE_SECURE = SECURE_SSL_REDIRECT
     SECURE_CONTENT_TYPE_NOSNIFF = True
-    X_FRAME_OPTIONS = 'DENY' # Empêche l'affichage dans des iframes pour éviter le clickjacking
+    SECURE_REFERRER_POLICY = "same-origin"
+    X_FRAME_OPTIONS = "DENY"
 
-DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {"console": {"class": "logging.StreamHandler"}},
+    "root": {"handlers": ["console"], "level": "INFO"},
+}
