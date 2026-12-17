@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Dépendances
+        run: |
+          sudo apt-get update && sudo apt-get install -y gettext fonts-dejavu-core
+          pip install -r requirements.txt
+      - name: Traductions
+        run: python manage.py compilemessages
+        env:
+          DEBUG: "True"
+      - name: Migrations à jour
+        run: python manage.py makemigrations --check --dry-run
+        env:
+          DEBUG: "True"
+      - name: Tests
+        run: python manage.py test
+        env:
+          DEBUG: "True"
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build de l'image
+        run: docker build -t test-temperament .
+      - name: Démarrage et contrôle de santé
+        run: |
+          docker run -d --name app -p 8000:8000 \
+            -e SECRET_KEY=ci -e ALLOWED_HOSTS=localhost,127.0.0.1 -e FORCER_HTTPS=False \
+            test-temperament
+          for i in $(seq 1 20); do curl -fs http://localhost:8000/sante/ && exit 0; sleep 2; done
+          docker logs app; exit 1

@@ -1,0 +1,17 @@
+{% load i18n %}
+<div>
+  <h2>{{ titre }}</h2>
+  {% if lignes_rep %}
+  <table>
+    <tbody>
+    {% for l in lignes_rep %}
+      <tr>
+        <td>{{ l.nom }}</td><td style="width: 40px">{{ l.n }}</td>
+        <td><div class="barre" style="min-width: 80px"><span style="width: {{ l.largeur|floatformat:0 }}%; background: {{ l.couleur }}"></span></div></td>
+        <td style="width: 45px">{{ l.part|floatformat:0 }} %</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}<p class="vide">{% translate "Pas encore de données." %}</p>{% endif %}
+</div>

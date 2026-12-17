@@ -1,0 +1,53 @@
+{% extends "temperament/base.html" %}
+{% load i18n %}
+{% block contenu %}
+<section class="hero">
+  <div class="conteneur hero__grille">
+    <div>
+      <p class="surtitre">{% translate "Test de personnalité" %}</p>
+      <h1>{% translate "Quel est votre tempérament ?" %}</h1>
+      <p class="hero__texte">
+        {% blocktranslate %}Colérique, sanguin, flegmatique ou mélancolique : répondez à {{ nb_questions }} affirmations simples et découvrez le mélange qui vous ressemble.{% endblocktranslate %}
+      </p>
+      <div class="hero__actions">
+        <a class="bouton bouton--grand" href="{% url 'questionnaire' %}">{% translate "Commencer le test" %}</a>
+        <span class="indication">{% translate "Environ 10 minutes · sans inscription" %}</span>
+      </div>
+    </div>
+    <div class="hero__visuel" aria-hidden="true">
+      {% for p in profils %}<span style="--c: {{ p.couleur }}">{{ p.nom }}</span>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="conteneur section">
+  <h2>{% translate "Comment ça marche" %}</h2>
+  <ol class="etapes-accueil">
+    <li>
+      <strong>{% blocktranslate %}{{ nb_etapes }} courtes étapes{% endblocktranslate %}</strong>
+      <span>{% translate "10 affirmations par écran. Répondez Oui ou Non, sans trop réfléchir : la première impression est souvent la bonne." %}</span>
+    </li>
+    <li>
+      <strong>{% translate "Votre profil" %}</strong>
+      <span>{% translate "Un graphique montre la part de chaque tempérament, avec une explication de votre profil dominant, ses points forts et quelques conseils." %}</span>
+    </li>
+    <li>
+      <strong>{% translate "À garder ou partager" %}</strong>
+      <span>{% translate "Téléchargez le résultat en PDF ou partagez-le par lien. Avec un compte, vous suivez aussi son évolution dans le temps." %}</span>
+    </li>
+  </ol>
+</section>
+
+<section class="conteneur section">
+  <h2>{% translate "Les quatre tempéraments" %}</h2>
+  <div class="cartes-temperaments">
+    {% for p in profils %}
+      <article class="carte carte--temperament" style="--c: {{ p.couleur }}">
+        <h3>{{ p.nom }}</h3>
+        <p class="mots-cles">{{ p.mots_cles|join:" · " }}</p>
+      </article>
+    {% endfor %}
+  </div>
+  <p class="centre"><a class="bouton" href="{% url 'questionnaire' %}">{% translate "Je fais le test" %}</a></p>
+</section>
+{% endblock %}

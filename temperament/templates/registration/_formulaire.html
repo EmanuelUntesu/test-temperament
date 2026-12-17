@@ -1,0 +1,20 @@
+{% load i18n %}
+{% if form.non_field_errors %}
+  <div class="message message--error" role="alert">{% for e in form.non_field_errors %}<p>{{ e }}</p>{% endfor %}</div>
+{% endif %}
+{% for champ in form %}
+  <div class="champ{% if champ.errors %} champ--erreur{% endif %}">
+    <label for="{{ champ.id_for_label }}">{{ champ.label }}</label>
+    {% if champ.field.widget.input_type == "password" %}
+      <div class="champ__mdp">
+        {{ champ }}
+        <button type="button" class="champ__voir" data-voir-mdp aria-pressed="false"
+                aria-label="{% translate 'Afficher le mot de passe' %}">{% translate "Afficher" %}</button>
+      </div>
+    {% else %}
+      {{ champ }}
+    {% endif %}
+    {% for e in champ.errors %}<p class="champ__erreur">{{ e }}</p>{% endfor %}
+    {% if champ.help_text %}<div class="champ__aide">{{ champ.help_text|safe }}</div>{% endif %}
+  </div>
+{% endfor %}

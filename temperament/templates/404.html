@@ -1,0 +1,10 @@
+{% extends "temperament/base.html" %}
+{% load i18n %}
+{% block titre %}{% translate "Page introuvable" %}{% endblock %}
+{% block contenu %}
+<div class="conteneur conteneur--formulaire centre section">
+  <h1>{% translate "Page introuvable" %}</h1>
+  <p>{% translate "Ce lien n'existe pas ou le résultat n'est plus partagé." %}</p>
+  <a class="bouton" href="{% url 'accueil' %}">{% translate "Retour à l'accueil" %}</a>
+</div>
+{% endblock %}
